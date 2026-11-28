@@ -1,0 +1,18 @@
+advisory_panel,sample_510k_count,median_review_days,min_review_days,max_review_days,global_median_review_days,benchmark_study_url
+Ophthalmic,3,271,153,323,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Multi-Specialty / General Devices,11,269,112,326,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Hematology,3,268,222,270,134,https://medsignalwatch.com/benchmarks/510k-review-times
+General Hospital,19,245,28,360,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Anesthesiology,7,242,29,402,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Immunology,3,227,65,269,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Radiology,32,156,21,273,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Cardiovascular,40,154,28,566,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Neurology,26,147,30,312,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Clinical Chemistry,12,142,26,445,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Obstetrics/Gynecology,9,140,97,275,134,https://medsignalwatch.com/benchmarks/510k-review-times
+"Gastroenterology, Urology",13,105,29,265,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Physical Medicine,9,105,37,201,134,https://medsignalwatch.com/benchmarks/510k-review-times
+"General, Plastic Surgery",40,96,29,394,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Microbiology,17,90,18,266,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Dental,21,90,1,296,134,https://medsignalwatch.com/benchmarks/510k-review-times
+Orthopedic,35,79,27,423,134,https://medsignalwatch.com/benchmarks/510k-review-times

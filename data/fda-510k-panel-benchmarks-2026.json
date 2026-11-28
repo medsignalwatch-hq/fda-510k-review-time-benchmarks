@@ -1,0 +1,484 @@
+{
+  "generatedAt": "2026-11-27T19:11:46.031Z",
+  "globalMedianReviewDays": 134,
+  "sample510kAnalyzed": 300,
+  "sampleRecallsAnalyzed": 100,
+  "totalWave1Hubs": 180,
+  "panelBenchmarks": [
+    {
+      "panel": "Ophthalmic",
+      "sampleCount": 3,
+      "medianDays": 271,
+      "minDays": 153,
+      "maxDays": 323
+    },
+    {
+      "panel": "Multi-Specialty / General Devices",
+      "sampleCount": 11,
+      "medianDays": 269,
+      "minDays": 112,
+      "maxDays": 326
+    },
+    {
+      "panel": "Hematology",
+      "sampleCount": 3,
+      "medianDays": 268,
+      "minDays": 222,
+      "maxDays": 270
+    },
+    {
+      "panel": "General Hospital",
+      "sampleCount": 19,
+      "medianDays": 245,
+      "minDays": 28,
+      "maxDays": 360
+    },
+    {
+      "panel": "Anesthesiology",
+      "sampleCount": 7,
+      "medianDays": 242,
+      "minDays": 29,
+      "maxDays": 402
+    },
+    {
+      "panel": "Immunology",
+      "sampleCount": 3,
+      "medianDays": 227,
+      "minDays": 65,
+      "maxDays": 269
+    },
+    {
+      "panel": "Radiology",
+      "sampleCount": 32,
+      "medianDays": 156,
+      "minDays": 21,
+      "maxDays": 273
+    },
+    {
+      "panel": "Cardiovascular",
+      "sampleCount": 40,
+      "medianDays": 154,
+      "minDays": 28,
+      "maxDays": 566
+    },
+    {
+      "panel": "Neurology",
+      "sampleCount": 26,
+      "medianDays": 147,
+      "minDays": 30,
+      "maxDays": 312
+    },
+    {
+      "panel": "Clinical Chemistry",
+      "sampleCount": 12,
+      "medianDays": 142,
+      "minDays": 26,
+      "maxDays": 445
+    },
+    {
+      "panel": "Obstetrics/Gynecology",
+      "sampleCount": 9,
+      "medianDays": 140,
+      "minDays": 97,
+      "maxDays": 275
+    },
+    {
+      "panel": "Gastroenterology, Urology",
+      "sampleCount": 13,
+      "medianDays": 105,
+      "minDays": 29,
+      "maxDays": 265
+    },
+    {
+      "panel": "Physical Medicine",
+      "sampleCount": 9,
+      "medianDays": 105,
+      "minDays": 37,
+      "maxDays": 201
+    },
+    {
+      "panel": "General, Plastic Surgery",
+      "sampleCount": 40,
+      "medianDays": 96,
+      "minDays": 29,
+      "maxDays": 394
+    },
+    {
+      "panel": "Microbiology",
+      "sampleCount": 17,
+      "medianDays": 90,
+      "minDays": 18,
+      "maxDays": 266
+    },
+    {
+      "panel": "Dental",
+      "sampleCount": 21,
+      "medianDays": 90,
+      "minDays": 1,
+      "maxDays": 296
+    },
+    {
+      "panel": "Orthopedic",
+      "sampleCount": 35,
+      "medianDays": 79,
+      "minDays": 27,
+      "maxDays": 423
+    }
+  ],
+  "recallLeaderboard": [
+    {
+      "productCode": "LNH",
+      "deviceName": "System, Nuclear Magnetic Resonance Imaging",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 297,
+      "clearances24m": 77,
+      "recallRatioPct": 385.7
+    },
+    {
+      "productCode": "OWB",
+      "deviceName": "Interventional Fluoroscopic X-Ray System",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 256,
+      "clearances24m": 50,
+      "recallRatioPct": 512
+    },
+    {
+      "productCode": "LRO",
+      "deviceName": "General Surgery Tray",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "recalls24m": 233,
+      "clearances24m": 18,
+      "recallRatioPct": 1294.4
+    },
+    {
+      "productCode": "KDD",
+      "deviceName": "Kit, Surgical Instrument, Disposable",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "recalls24m": 199,
+      "clearances24m": 18,
+      "recallRatioPct": 1105.6
+    },
+    {
+      "productCode": "FPA",
+      "deviceName": "Set, Administration, Intravascular",
+      "medicalSpecialty": "General Hospital",
+      "recalls24m": 173,
+      "clearances24m": 24,
+      "recallRatioPct": 720.8
+    },
+    {
+      "productCode": "FMF",
+      "deviceName": "Syringe, Piston",
+      "medicalSpecialty": "General Hospital",
+      "recalls24m": 120,
+      "clearances24m": 36,
+      "recallRatioPct": 333.3
+    },
+    {
+      "productCode": "OEZ",
+      "deviceName": "Cardiovascular Procedure Kit",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 114,
+      "clearances24m": 18,
+      "recallRatioPct": 633.3
+    },
+    {
+      "productCode": "OJH",
+      "deviceName": "Orthopedic Tray",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "recalls24m": 112,
+      "clearances24m": 18,
+      "recallRatioPct": 622.2
+    },
+    {
+      "productCode": "JWH",
+      "deviceName": "Prosthesis, Knee, Patellofemorotibial, Semi-Constrained, Cemented, Polymer/Metal/Polymer",
+      "medicalSpecialty": "Orthopedic",
+      "recalls24m": 101,
+      "clearances24m": 53,
+      "recallRatioPct": 190.6
+    },
+    {
+      "productCode": "IYN",
+      "deviceName": "System, Imaging, Pulsed Doppler, Ultrasonic",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 100,
+      "clearances24m": 152,
+      "recallRatioPct": 65.8
+    },
+    {
+      "productCode": "JAK",
+      "deviceName": "System, X-Ray, Tomography, Computed",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 100,
+      "clearances24m": 75,
+      "recallRatioPct": 133.3
+    },
+    {
+      "productCode": "FRN",
+      "deviceName": "Pump, Infusion",
+      "medicalSpecialty": "General Hospital",
+      "recalls24m": 97,
+      "clearances24m": 15,
+      "recallRatioPct": 646.7
+    },
+    {
+      "productCode": "GEI",
+      "deviceName": "Electrosurgical, Cutting & Coagulation & Accessories",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "recalls24m": 81,
+      "clearances24m": 155,
+      "recallRatioPct": 52.3
+    },
+    {
+      "productCode": "MHX",
+      "deviceName": "Monitor, Physiological, Patient(With Arrhythmia Detection Or Alarms)",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 80,
+      "clearances24m": 28,
+      "recallRatioPct": 285.7
+    },
+    {
+      "productCode": "DQO",
+      "deviceName": "Catheter, Intravascular, Diagnostic",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 79,
+      "clearances24m": 18,
+      "recallRatioPct": 438.9
+    },
+    {
+      "productCode": "BRY",
+      "deviceName": "Cabinet, Table And Tray, Anesthesia",
+      "medicalSpecialty": "Anesthesiology",
+      "recalls24m": 77,
+      "clearances24m": 18,
+      "recallRatioPct": 427.8
+    },
+    {
+      "productCode": "LLZ",
+      "deviceName": "System, Image Processing, Radiological",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 72,
+      "clearances24m": 169,
+      "recallRatioPct": 42.6
+    },
+    {
+      "productCode": "KCY",
+      "deviceName": "Tourniquet, Pneumatic",
+      "medicalSpecialty": "General, Plastic Surgery",
+      "recalls24m": 72,
+      "clearances24m": 18,
+      "recallRatioPct": 400
+    },
+    {
+      "productCode": "IZL",
+      "deviceName": "System, X-Ray, Mobile",
+      "medicalSpecialty": "Radiology",
+      "recalls24m": 71,
+      "clearances24m": 27,
+      "recallRatioPct": 263
+    },
+    {
+      "productCode": "JJE",
+      "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
+      "medicalSpecialty": "Clinical Chemistry",
+      "recalls24m": 70,
+      "clearances24m": 18,
+      "recallRatioPct": 388.9
+    },
+    {
+      "productCode": "OES",
+      "deviceName": "Cardiac Catheterization Kit",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 64,
+      "clearances24m": 18,
+      "recallRatioPct": 355.6
+    },
+    {
+      "productCode": "KNS",
+      "deviceName": "Unit, Electrosurgical, Endoscopic (With Or Without Accessories)",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "recalls24m": 61,
+      "clearances24m": 16,
+      "recallRatioPct": 381.3
+    },
+    {
+      "productCode": "CBK",
+      "deviceName": "Ventilator, Continuous, Facility Use",
+      "medicalSpecialty": "Anesthesiology",
+      "recalls24m": 60,
+      "clearances24m": 16,
+      "recallRatioPct": 375
+    },
+    {
+      "productCode": "NAY",
+      "deviceName": "System, Surgical, Computer Controlled Instrument",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "recalls24m": 58,
+      "clearances24m": 34,
+      "recallRatioPct": 170.6
+    },
+    {
+      "productCode": "DSY",
+      "deviceName": "Prosthesis, Vascular Graft, Of 6mm And Greater Diameter",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 57,
+      "clearances24m": 18,
+      "recallRatioPct": 316.7
+    },
+    {
+      "productCode": "DYB",
+      "deviceName": "Introducer, Catheter",
+      "medicalSpecialty": "Cardiovascular",
+      "recalls24m": 56,
+      "clearances24m": 51,
+      "recallRatioPct": 109.8
+    },
+    {
+      "productCode": "BSZ",
+      "deviceName": "Gas-Machine, Anesthesia",
+      "medicalSpecialty": "Anesthesiology",
+      "recalls24m": 55,
+      "clearances24m": 18,
+      "recallRatioPct": 305.6
+    },
+    {
+      "productCode": "CHL",
+      "deviceName": "Electrode Measurement, Blood-Gases (Pco2, Po2) And Blood Ph",
+      "medicalSpecialty": "Clinical Chemistry",
+      "recalls24m": 52,
+      "clearances24m": 18,
+      "recallRatioPct": 288.9
+    },
+    {
+      "productCode": "FDE",
+      "deviceName": "Laparoscopy Kit",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "recalls24m": 51,
+      "clearances24m": 18,
+      "recallRatioPct": 283.3
+    },
+    {
+      "productCode": "KNT",
+      "deviceName": "Tubes, Gastrointestinal (And Accessories)",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "recalls24m": 50,
+      "clearances24m": 16,
+      "recallRatioPct": 312.5
+    }
+  ],
+  "aiSoftwareCodes": [
+    {
+      "productCode": "QIH",
+      "deviceName": "Automated Radiological Image Processing Software",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 238,
+      "medianReviewDays": 116
+    },
+    {
+      "productCode": "LLZ",
+      "deviceName": "System, Image Processing, Radiological",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 169,
+      "medianReviewDays": 148
+    },
+    {
+      "productCode": "DQK",
+      "deviceName": "Computer, Diagnostic, Programmable",
+      "medicalSpecialty": "Cardiovascular",
+      "clearances24m": 62,
+      "medianReviewDays": 140
+    },
+    {
+      "productCode": "QAS",
+      "deviceName": "Radiological Computer-Assisted Triage And Notification Software",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 40,
+      "medianReviewDays": 78
+    },
+    {
+      "productCode": "NAY",
+      "deviceName": "System, Surgical, Computer Controlled Instrument",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "clearances24m": 34,
+      "medianReviewDays": 105
+    },
+    {
+      "productCode": "MHX",
+      "deviceName": "Monitor, Physiological, Patient(With Arrhythmia Detection Or Alarms)",
+      "medicalSpecialty": "Cardiovascular",
+      "clearances24m": 28,
+      "medianReviewDays": 154
+    },
+    {
+      "productCode": "MYN",
+      "deviceName": "Analyzer, Medical Image",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 24,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "QDQ",
+      "deviceName": "Radiological Computer Assisted Detection/Diagnosis Software For Lesions Suspicious For Cancer",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 23,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "MWI",
+      "deviceName": "Monitor, Physiological, Patient (Without Arrhythmia Detection Or Alarms)",
+      "medicalSpecialty": "Cardiovascular",
+      "clearances24m": 21,
+      "medianReviewDays": 154
+    },
+    {
+      "productCode": "QKB",
+      "deviceName": "Radiological Image Processing Software For Radiation Therapy",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 21,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "MQB",
+      "deviceName": "Solid State X-Ray Imager (Flat Panel/Digital Imager)",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 19,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "QJI",
+      "deviceName": "Interoperable Automated Glycemic Controller",
+      "medicalSpecialty": "Clinical Chemistry",
+      "clearances24m": 17,
+      "medianReviewDays": 142
+    },
+    {
+      "productCode": "POK",
+      "deviceName": "Computer-Assisted Diagnostic Software For Lesions Suspicious For Cancer",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 16,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "QNP",
+      "deviceName": "Gastrointestinal Lesion Software Detection System",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "clearances24m": 15,
+      "medianReviewDays": 105
+    },
+    {
+      "productCode": "JJE",
+      "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
+      "medicalSpecialty": "Clinical Chemistry",
+      "clearances24m": 18,
+      "medianReviewDays": 142
+    },
+    {
+      "productCode": "MKJ",
+      "deviceName": "Automated External Defibrillators (Non-Wearable)",
+      "medicalSpecialty": "Cardiovascular",
+      "clearances24m": 18,
+      "medianReviewDays": 154
+    }
+  ]
+}

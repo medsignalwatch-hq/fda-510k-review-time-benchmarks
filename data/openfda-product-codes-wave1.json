@@ -1,0 +1,4030 @@
+[
+  {
+    "productCode": "QIH",
+    "deviceName": "Automated Radiological Image Processing Software",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To provide automated radiological image processing and analysis tools. Software implementing artificial intelligence including nonadaptive machine learning algorithms trained with clinical and/or artificial data. In these devices, the algorithm training data typically impacts device performance. Adaptive AI algorithms are not within scope of this product code.",
+    "clearances24m": 238,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 116,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Ewoosoft",
+        "count": 1
+      },
+      {
+        "name": "Peek Health",
+        "count": 1
+      },
+      {
+        "name": "Avicenna AI",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "GEX",
+    "deviceName": "Powered Laser Surgical Instrument",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4810",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A laser (light amplification by stimulated emission of radiation) based device having coherence, collimated and typically monochromatic radiation. Typically indicated to to cut, destroy, remove or coagulate tissue, generally soft tissue, for general surgical purpose in medical specialties of general and plastic surgery, dermatology/aesthetic, podiatry, otolaryngology (ent), gynecology, neurosurgery, orthopedics (soft tissue), dental and oral surgery, and dentistry. The classification regulation 21 cfr 878.4810 describes a device that is carbon dioxide or argon laser intended to cut, destroy, remove or coagulate tissue by the light.",
+    "clearances24m": 227,
+    "recalls24m": 27,
+    "recallRatioPct": 11.9,
+    "medianReviewDays": 83,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Sanhe Perfectlaser",
+        "count": 2
+      },
+      {
+        "name": "Suzhou Foremed Legend",
+        "count": 1
+      },
+      {
+        "name": "Quanta System",
+        "count": 1
+      },
+      {
+        "name": "Borze",
+        "count": 1
+      },
+      {
+        "name": "Risu",
+        "count": 1
+      },
+      {
+        "name": "Beijing Sea Heart",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LLZ",
+    "deviceName": "System, Image Processing, Radiological",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.2050).",
+    "clearances24m": 169,
+    "recalls24m": 72,
+    "recallRatioPct": 42.6,
+    "medianReviewDays": 148,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "The Jacobs Institute",
+        "count": 1
+      },
+      {
+        "name": "Elevate Imaging",
+        "count": 1
+      },
+      {
+        "name": "Canon Informatics",
+        "count": 1
+      },
+      {
+        "name": "Mim Software",
+        "count": 1
+      },
+      {
+        "name": "Perception Vision",
+        "count": 1
+      },
+      {
+        "name": "Higia D",
+        "count": 1
+      },
+      {
+        "name": "Intelerad",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HRS",
+    "deviceName": "Plate, Fixation, Bone",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3030",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3030).",
+    "clearances24m": 164,
+    "recalls24m": 43,
+    "recallRatioPct": 26.2,
+    "medianReviewDays": 76,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Stryker",
+        "count": 1
+      },
+      {
+        "name": "Hero Orthopedics",
+        "count": 1
+      },
+      {
+        "name": "Arthrex",
+        "count": 1
+      },
+      {
+        "name": "Skeletal Dynamics",
+        "count": 1
+      },
+      {
+        "name": "Pace Surgical",
+        "count": 1
+      },
+      {
+        "name": "Globus",
+        "count": 1
+      },
+      {
+        "name": "Smith+Nephew",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "GEI",
+    "deviceName": "Electrosurgical, Cutting & Coagulation & Accessories",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4400",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission if the device is reusable and has specific design features (please refer to Table 2 of 82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 155,
+    "recalls24m": 81,
+    "recallRatioPct": 52.3,
+    "medianReviewDays": 93,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Single Pass",
+        "count": 1
+      },
+      {
+        "name": "Stryker",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IYN",
+    "deviceName": "System, Imaging, Pulsed Doppler, Ultrasonic",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1550",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1550).",
+    "clearances24m": 152,
+    "recalls24m": 100,
+    "recallRatioPct": 65.8,
+    "medianReviewDays": 200,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Burl Concepts",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Mindray Bio",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OLO",
+    "deviceName": "Orthopedic Stereotaxic Instrument",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.4560",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Stereotaxic guidance during orthopedic surgery procedures. Indicated for Orthopedic joint or spine surgery. Neurological stereotaxic instruments are classified under product code HAW.",
+    "clearances24m": 127,
+    "recalls24m": 42,
+    "recallRatioPct": 33.1,
+    "medianReviewDays": 94,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Blue Ortho",
+        "count": 1
+      },
+      {
+        "name": "7D Surgical Ulc",
+        "count": 1
+      },
+      {
+        "name": "Think Surgical",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ITI",
+    "deviceName": "Wheelchair, Powered",
+    "deviceClass": "2",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.3860",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A powered wheelchair is a battery-operated device with wheels that is intended for medical purposes to provide mobility to persons restricted to a sitting position. FDA interprets mobility to persons restricted to a sitting position to mean the device type is intended to provide mobility to individuals who have mobility impairments and require an assistive device for mobility. NOTE: This type of device is not intended to climb stairs (see product code: IMK).",
+    "clearances24m": 108,
+    "recalls24m": 22,
+    "recallRatioPct": 20.4,
+    "medianReviewDays": 120,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Anhui Jbh Apparatus",
+        "count": 2
+      },
+      {
+        "name": "Xmo Robotics Shenzhen",
+        "count": 1
+      },
+      {
+        "name": "Maikang Equipment Hebei",
+        "count": 1
+      },
+      {
+        "name": "Anhui Longway",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NHA",
+    "deviceName": "Abutment, Implant, Dental, Endosseous",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3630",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "To be used in conjunction with an endosseous dental implant fixture to aid in prosthetic rehabilitation.",
+    "clearances24m": 106,
+    "recalls24m": 19,
+    "recallRatioPct": 17.9,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NKB",
+    "deviceName": "Thoracolumbosacral Pedicle Screw System",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3070",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to provide immobilization and stabilization of spinal segments in thoracic, lumbar, and sacral spine as an adjunct to fusion.",
+    "clearances24m": 95,
+    "recalls24m": 14,
+    "recallRatioPct": 14.7,
+    "medianReviewDays": 76,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "K2m",
+        "count": 1
+      },
+      {
+        "name": "Seaspine Orthopedics",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MAX",
+    "deviceName": "Intervertebral Fusion Device With Bone Graft, Lumbar",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3080",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to stabilize spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft.",
+    "clearances24m": 88,
+    "recalls24m": 11,
+    "recallRatioPct": 12.5,
+    "medianReviewDays": 89,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Zavation Products",
+        "count": 1
+      },
+      {
+        "name": "Solco Biomedical India",
+        "count": 1
+      },
+      {
+        "name": "Medtronic",
+        "count": 1
+      },
+      {
+        "name": "Alphatec Spine",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OHS",
+    "deviceName": "Light Based Over The Counter Wrinkle Reduction",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4810",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Use of light based treatment to reduce wrinkles on the body in general or specific anatomical locations depending on the information provided.",
+    "clearances24m": 87,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 81,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Shenzhen Jianchao Intelligent",
+        "count": 1
+      },
+      {
+        "name": "Guangdong Newdermo Biotech",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Bway Tech",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Xinlong Precision",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Accompany",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DZE",
+    "deviceName": "Implant, Endosseous, Root-Form",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3640",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3640).",
+    "clearances24m": 86,
+    "recalls24m": 7,
+    "recallRatioPct": 8.1,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Alpha Bio Tec",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HGX",
+    "deviceName": "Pump, Breast, Powered",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.5160",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Obstetrics/Gynecology (21 CFR 884.5160).",
+    "clearances24m": 81,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Ningbo Dearevery Electronic",
+        "count": 1
+      },
+      {
+        "name": "Nenesupply",
+        "count": 1
+      },
+      {
+        "name": "Tomy",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MBI",
+    "deviceName": "Fastener, Fixation, Nondegradable, Soft Tissue",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3040",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3040).",
+    "clearances24m": 80,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 28,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Arthrex",
+        "count": 1
+      },
+      {
+        "name": "Smith+Nephew",
+        "count": 1
+      },
+      {
+        "name": "Theramicro",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "GCJ",
+    "deviceName": "Laparoscope, General & Plastic Surgery",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission if the device is reusable and has specific design features (please refer to Table 2 of 82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 77,
+    "recalls24m": 38,
+    "recallRatioPct": 49.4,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Bloom Surgical",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LNH",
+    "deviceName": "System, Nuclear Magnetic Resonance Imaging",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1000",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1000).",
+    "clearances24m": 77,
+    "recalls24m": 297,
+    "recallRatioPct": 385.7,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Siemens Healthineers",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DXN",
+    "deviceName": "System, Measurement, Blood-Pressure, Non-Invasive",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1130",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1130).",
+    "clearances24m": 76,
+    "recalls24m": 8,
+    "recallRatioPct": 10.5,
+    "medianReviewDays": 403,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Qingdao Yasee Device",
+        "count": 1
+      },
+      {
+        "name": "Jiangsu Yuyue Equipment",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JAK",
+    "deviceName": "System, X-Ray, Tomography, Computed",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1750",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1750).",
+    "clearances24m": 75,
+    "recalls24m": 100,
+    "recallRatioPct": 133.3,
+    "medianReviewDays": 233,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Bunkerhill Health",
+        "count": 1
+      },
+      {
+        "name": "Coreline Soft",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LZA",
+    "deviceName": "Polymer Patient Examination Glove",
+    "deviceClass": "1",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.6250",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A nitrile (or polymer) patient examination glove is a disposable device made of nitrile rubber or synthetic polymers that may or may not bear a trace amount of residual powder, and is intended to be worn on the hand for medical purposes to provide a barrier against potentially infectious materials and other contaminants.",
+    "clearances24m": 71,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 225,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Yty Industry Manjung",
+        "count": 1
+      },
+      {
+        "name": "Vietglove",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OHT",
+    "deviceName": "Light Based Over-The-Counter Hair Removal",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4810",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Over-the-counter device uses thermal energy to kill hair follicles for hair removal.",
+    "clearances24m": 64,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 177,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Shenzhen Mlay Intelligent",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Qiyue Trading",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DQK",
+    "deviceName": "Computer, Diagnostic, Programmable",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1425",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1425).",
+    "clearances24m": 62,
+    "recalls24m": 35,
+    "recallRatioPct": 56.5,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Merge",
+        "count": 1
+      },
+      {
+        "name": "Catheter Precision",
+        "count": 1
+      },
+      {
+        "name": "Pulseai",
+        "count": 1
+      },
+      {
+        "name": "Rhythm AI",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EIH",
+    "deviceName": "Powder, Porcelain",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.6660",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.6660).",
+    "clearances24m": 58,
+    "recalls24m": 7,
+    "recallRatioPct": 12.1,
+    "medianReviewDays": 87,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Amann Girrbach",
+        "count": 1
+      },
+      {
+        "name": "Zirconia Collective",
+        "count": 1
+      },
+      {
+        "name": "Fanen New Materials",
+        "count": 1
+      },
+      {
+        "name": "Dentmedi",
+        "count": 1
+      },
+      {
+        "name": "Hass",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QJP",
+    "deviceName": "Catheter, Percutaneous, Neurovasculature",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1250",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To provide vascular access to the neurovasculature for interventional or diagnostic procedures",
+    "clearances24m": 55,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Perfuze",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FRO",
+    "deviceName": "Dressing, Wound, Drug",
+    "deviceClass": "U",
+    "medicalSpecialty": "Multi-Specialty / General Devices",
+    "regulationNumber": "N/A",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class U medical device under Multi-Specialty / General Devices.",
+    "clearances24m": 54,
+    "recalls24m": 20,
+    "recallRatioPct": 37,
+    "medianReviewDays": 270,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Suzhou Microport Regenerative",
+        "count": 1
+      },
+      {
+        "name": "Coloplast",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HWC",
+    "deviceName": "Screw, Fixation, Bone",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3040",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3040).",
+    "clearances24m": 54,
+    "recalls24m": 33,
+    "recallRatioPct": 61.1,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "GM Dos Reis",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JWH",
+    "deviceName": "Prosthesis, Knee, Patellofemorotibial, Semi-Constrained, Cemented, Polymer/Metal/Polymer",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3560",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3560).",
+    "clearances24m": 53,
+    "recalls24m": 101,
+    "recallRatioPct": 190.6,
+    "medianReviewDays": 65,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Suzhou Microport Orthorecon",
+        "count": 2
+      },
+      {
+        "name": "Corin",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DYB",
+    "deviceName": "Introducer, Catheter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1340",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1340).",
+    "clearances24m": 51,
+    "recalls24m": 56,
+    "recallRatioPct": 109.8,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EBF",
+    "deviceName": "Material, Tooth Shade, Resin",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3690",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3690).",
+    "clearances24m": 50,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OWB",
+    "deviceName": "Interventional Fluoroscopic X-Ray System",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1650",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Interventional fluoroscopy",
+    "clearances24m": 50,
+    "recalls24m": 256,
+    "recallRatioPct": 512,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Philips",
+        "count": 9
+      },
+      {
+        "name": "Canon System",
+        "count": 3
+      },
+      {
+        "name": "Shimadzu Division",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DQY",
+    "deviceName": "Catheter, Percutaneous",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1250",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1250).",
+    "clearances24m": 49,
+    "recalls24m": 24,
+    "recallRatioPct": 49,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Imds Operation",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MQV",
+    "deviceName": "Filler, Bone Void, Calcium Compound",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3045",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3045).",
+    "clearances24m": 48,
+    "recalls24m": 10,
+    "recallRatioPct": 20.8,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Marine Biomedical",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HSB",
+    "deviceName": "Rod, Fixation, Intramedullary And Accessories",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3020",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3020).",
+    "clearances24m": 47,
+    "recalls24m": 31,
+    "recallRatioPct": 66,
+    "medianReviewDays": 180,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Medline Industries",
+        "count": 1
+      },
+      {
+        "name": "Mcginley Orthopaedic Innovations",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "INI",
+    "deviceName": "Vehicle, Motorized 3-Wheeled",
+    "deviceClass": "2",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.3800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Physical Medicine (21 CFR 890.3800).",
+    "clearances24m": 44,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FGB",
+    "deviceName": "Ureteroscope And Accessories, Flexible/Rigid",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To perform various diagnostic and therapeutic procedures within the urinary tract. For reusable, flexible endoscopes in this product code, validated reprocessing instructions and reprocessing validation data must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 43,
+    "recalls24m": 16,
+    "recallRatioPct": 37.2,
+    "medianReviewDays": 168,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Zhejiang Geyi Instrument",
+        "count": 1
+      },
+      {
+        "name": "Vein 360",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EOQ",
+    "deviceName": "Bronchoscope (Flexible Or Rigid)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Ear, Nose, Throat",
+    "regulationNumber": "874.4680",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A bronchoscope (flexible or rigid) and accessories is a tubular endoscopic device with any of a group of accessory devices which attach to the bronchoscope and is intended to examine or treat the larynx and tracheobronchial tree. If the device is reprocessed, reprocessing validation data for this device type must be included in a 510(k) submission. If the device is reusable, validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 42,
+    "recalls24m": 40,
+    "recallRatioPct": 95.2,
+    "medianReviewDays": 134,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NUH",
+    "deviceName": "Stimulator, Nerve, Transcutaneous, Over-The-Counter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.5890",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "TEMPORARY RELIEF OF PAIN DUE TO SORE/ACHING MUSCLES",
+    "clearances24m": 40,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 147,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Hong Qiangxing Shenzhen",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ODP",
+    "deviceName": "Intervertebral Fusion Device With Bone Graft, Cervical",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3080",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to stabilize cervical spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft.",
+    "clearances24m": 40,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QAS",
+    "deviceName": "Radiological Computer-Assisted Triage And Notification Software",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2080",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Radiological computer-assisted triage and notification software is an image processing device intended to aid in prioritization and triage of time sensitive patient detection and diagnosis based on the analysis of medical images acquired from radiological signal acquisition systems. The device identifies or prioritizes time sensitive imaging for review by prespecified clinical users based on software-based image analysis but does not provide information from the image analysis other than triage and notification .",
+    "clearances24m": 40,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 78,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "A2z Radiology AI",
+        "count": 1
+      },
+      {
+        "name": "Ever Fortune AI",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DQA",
+    "deviceName": "Oximeter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.2700",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.2700).",
+    "clearances24m": 39,
+    "recalls24m": 19,
+    "recallRatioPct": 48.7,
+    "medianReviewDays": 123,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Soterix",
+        "count": 1
+      },
+      {
+        "name": "Sibel Health",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KGN",
+    "deviceName": "Wound Dressing With Animal-Derived Material(S)",
+    "deviceClass": "U",
+    "medicalSpecialty": "Multi-Specialty / General Devices",
+    "regulationNumber": "N/A",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class U medical device under Multi-Specialty / General Devices.",
+    "clearances24m": 39,
+    "recalls24m": 12,
+    "recallRatioPct": 30.8,
+    "medianReviewDays": 256,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Kerecis",
+        "count": 1
+      },
+      {
+        "name": "Berkeley Advanced Biomaterials",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QEW",
+    "deviceName": "Peripheral Mechanical Thrombectomy With Aspiration",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.5150",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To mechanically disrupt thrombus and/or debris prior to removal from the peripheral vasculature through aspiration.",
+    "clearances24m": 38,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IRP",
+    "deviceName": "Massager, Powered Inflatable Tube",
+    "deviceClass": "2",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.5650",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Physical Medicine (21 CFR 890.5650).",
+    "clearances24m": 37,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NRY",
+    "deviceName": "Catheter, Thrombus Retriever",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1250",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "The device is intended to restore blood flow by removing thrombus/clots in patients experiencing ischemic stroke. The prior clearances in this category have been limited to simply identifying catheter placed in the peripheral, coronary, and neurovasculature. It is felt that this is a unique claim and should not be combined with previously cleared catheters under a general procode.",
+    "clearances24m": 37,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 78,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Toro Neurovascular",
+        "count": 1
+      },
+      {
+        "name": "Route 92",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FMF",
+    "deviceName": "Syringe, Piston",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5860",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5860).",
+    "clearances24m": 36,
+    "recalls24m": 120,
+    "recallRatioPct": 333.3,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OUR",
+    "deviceName": "Sacroiliac Joint Fixation",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3040",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "sacroiliac joint fusion",
+    "clearances24m": 36,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "VY Spine",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "PHX",
+    "deviceName": "Shoulder Prosthesis, Reverse Configuration",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3660",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to be used to relieve pain and to replace the glenoid and humeral side of the shoulder joint in order to restore mobility in a grossly rotator cuff deficient joint with severe arthropathy or a previous joint replacement with a grossly rotator cuff deficient joint.",
+    "clearances24m": 36,
+    "recalls24m": 36,
+    "recallRatioPct": 100,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Restor3d",
+        "count": 2
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IYE",
+    "deviceName": "Accelerator, Linear, Medical",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.5050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.5050).",
+    "clearances24m": 35,
+    "recalls24m": 15,
+    "recallRatioPct": 42.9,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LPL",
+    "deviceName": "Lenses, Soft Contact, Daily Wear",
+    "deviceClass": "2",
+    "medicalSpecialty": "Ophthalmic",
+    "regulationNumber": "886.5925",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Ophthalmic (21 CFR 886.5925).",
+    "clearances24m": 35,
+    "recalls24m": 1,
+    "recallRatioPct": 2.9,
+    "medianReviewDays": 297,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "ST Shine Optical",
+        "count": 1
+      },
+      {
+        "name": "Visco Vision",
+        "count": 1
+      },
+      {
+        "name": "Coopervision",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KWQ",
+    "deviceName": "Appliance, Fixation, Spinal Intervertebral Body",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3060",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3060).",
+    "clearances24m": 34,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LZO",
+    "deviceName": "Prosthesis, Hip, Semi-Constrained, Metal/Ceramic/Polymer, Cemented Or Non-Porous, Uncemented",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3353",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3353).",
+    "clearances24m": 34,
+    "recalls24m": 12,
+    "recallRatioPct": 35.3,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NAY",
+    "deviceName": "System, Surgical, Computer Controlled Instrument",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "If the device is reusable, validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 34,
+    "recalls24m": 58,
+    "recallRatioPct": 170.6,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Intuitive Surgical",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DQX",
+    "deviceName": "Wire, Guide, Catheter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1330",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1330).",
+    "clearances24m": 33,
+    "recalls24m": 17,
+    "recallRatioPct": 51.5,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NGX",
+    "deviceName": "Stimulator, Muscle, Powered, For Muscle Conditioning",
+    "deviceClass": "2",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.5850",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A powered muscle stimulator for muscle conditioning is a device used for other than medical purposes to apply an electrical current to electrodes on a person's skin to temporarily affect the stimulated muscle's contractile properties, force output, and/or fatigue resistance. Unlike the classified Powered Muscle Stimulator devices intended for use in physical medicine and rehabilitation, this device is not intended for use in patients with medical conditions and is intended only for muscle conditioning purposes.",
+    "clearances24m": 33,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Changsha Anxiang",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QOF",
+    "deviceName": "Multi-Target Respiratory Specimen Nucleic Acid Test Including Sars-Cov-2 And Other Microbial Agents",
+    "deviceClass": "2",
+    "medicalSpecialty": "Microbiology",
+    "regulationNumber": "866.3981",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A device to detect and identify nucleic acid targets in respiratory specimens from microbial agents that cause the SARS-CoV-2 respiratory infection and other microbial agents when in a multi-target test is an in vitro diagnostic device intended for the detection and identification of SARS-CoV-2 and other microbial agents when in a multi-target test in human clinical respiratory specimens from patients suspected of respiratory infection who are at risk for exposure or who may have been exposed to these agents. The device is intended to aid in the diagnosis of respiratory infection in conjunction with other clinical, epidemiologic, and laboratory data or other risk factors.",
+    "clearances24m": 32,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 30,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cepheid®",
+        "count": 2
+      },
+      {
+        "name": "Genmark Diagnostics",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LRK",
+    "deviceName": "Device, Anti-Snoring",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.5570",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.5570).",
+    "clearances24m": 31,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 48,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Ortho Tain",
+        "count": 1
+      },
+      {
+        "name": "Park Dental Research",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NXC",
+    "deviceName": "Aligner, Sequential",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.5470",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "The device moves the teeth by continuous gentle force for treatment of minor tooth malocclusion.",
+    "clearances24m": 31,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Hangzhou Shining3d Dental",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NFO",
+    "deviceName": "Stimulator, Transcutaneous Electrical, Aesthetic Purposes",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.5890",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Neurology (21 CFR 882.5890).",
+    "clearances24m": 30,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 164,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Foreo",
+        "count": 2
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OVD",
+    "deviceName": "Intervertebral Fusion Device With Integrated Fixation, Lumbar",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3080",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to stabilize lumbar spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft with or without supplemental fixation.",
+    "clearances24m": 30,
+    "recalls24m": 10,
+    "recallRatioPct": 33.3,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IOR",
+    "deviceName": "Wheelchair, Mechanical",
+    "deviceClass": "1",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.3850",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A mechanical wheelchair is a manually operated device with wheels that is intended for medical purposes to provide mobility to persons restricted to a sitting position. FDA interprets mobility to persons restricted to a sitting position to mean the device type is intended to provide mobility to individuals who have mobility impairments and/or require an assistive device for mobility.",
+    "clearances24m": 29,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Zhenjiang Assure Equipment",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KPS",
+    "deviceName": "System, Tomography, Computed, Emission",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1200).",
+    "clearances24m": 29,
+    "recalls24m": 47,
+    "recallRatioPct": 162.1,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NUC",
+    "deviceName": "Lubricant, Personal",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.5300",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This device is a personal lubricant, for penile and/or vaginal application, intended to moisturize and lubricate, to enhance the ease and comfort of intimate sexual activity, and supplement the body's natural lubrication. This product may or may not be compatible with natural rubber latex, polyisoprene, and/or polyurethane condoms.",
+    "clearances24m": 29,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OVE",
+    "deviceName": "Intervertebral Fusion Device With Integrated Fixation, Cervical",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3080",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "Intended to stabilize cervical spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft with or without supplemental fixation.",
+    "clearances24m": 29,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FMI",
+    "deviceName": "Needle, Hypodermic, Single Lumen",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5570",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5570).",
+    "clearances24m": 28,
+    "recalls24m": 8,
+    "recallRatioPct": 28.6,
+    "medianReviewDays": 117,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "HH Global",
+        "count": 1
+      },
+      {
+        "name": "Promisemed Hangzhou Meditech",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "GEH",
+    "deviceName": "Unit, Cryosurgical, Accessories",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4350",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.4350).",
+    "clearances24m": 28,
+    "recalls24m": 15,
+    "recallRatioPct": 53.6,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cryoconcepts",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "GXY",
+    "deviceName": "Electrode, Cutaneous",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.1320",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Neurology (21 CFR 882.1320).",
+    "clearances24m": 28,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 89,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Wuxi Jiajian Instrument",
+        "count": 1
+      },
+      {
+        "name": "Bionit Labs",
+        "count": 1
+      },
+      {
+        "name": "Biowave",
+        "count": 1
+      },
+      {
+        "name": "Bozhou Rongjian Appliance",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IYO",
+    "deviceName": "System, Imaging, Pulsed Echo, Ultrasonic",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1560",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1560).",
+    "clearances24m": 28,
+    "recalls24m": 9,
+    "recallRatioPct": 32.1,
+    "medianReviewDays": 163,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Evident Vascular",
+        "count": 1
+      },
+      {
+        "name": "Rivanna",
+        "count": 1
+      },
+      {
+        "name": "Lilium Otsuka",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KCT",
+    "deviceName": "Sterilization Wrap Containers, Trays, Cassettes & Other Accessories",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.6850",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.6850).",
+    "clearances24m": 28,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "S I",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MHX",
+    "deviceName": "Monitor, Physiological, Patient(With Arrhythmia Detection Or Alarms)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1025",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1025).",
+    "clearances24m": 28,
+    "recalls24m": 80,
+    "recallRatioPct": 285.7,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "GE Information",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MUJ",
+    "deviceName": "System, Planning, Radiation Therapy Treatment",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.5050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.5050).",
+    "clearances24m": 28,
+    "recalls24m": 48,
+    "recallRatioPct": 171.4,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BZD",
+    "deviceName": "Ventilator, Non-Continuous (Respirator)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5905",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5905).",
+    "clearances24m": 27,
+    "recalls24m": 13,
+    "recallRatioPct": 48.1,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Suzhou Yuyue",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EBI",
+    "deviceName": "Resin, Denture, Relining, Repairing, Rebasing",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3760",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3760).",
+    "clearances24m": 27,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "IZL",
+    "deviceName": "System, X-Ray, Mobile",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1720",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1720).",
+    "clearances24m": 27,
+    "recalls24m": 71,
+    "recallRatioPct": 263,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Aspen Imaging",
+        "count": 1
+      },
+      {
+        "name": "Philips",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OAP",
+    "deviceName": "Laser, Comb, Hair",
+    "deviceClass": "2",
+    "medicalSpecialty": "Physical Medicine",
+    "regulationNumber": "890.5500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Promote hair growth in males with androgenic alopecia and norwood hamilton classification of iia to v",
+    "clearances24m": 27,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 61,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Shenzhen Xinlong Precision",
+        "count": 1
+      },
+      {
+        "name": "Shenzhen Rainbow",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FXX",
+    "deviceName": "Mask, Surgical",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4040",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.4040).",
+    "clearances24m": 26,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LPH",
+    "deviceName": "Prosthesis, Hip, Semi-Constrained, Metal/Polymer, Porous Uncemented",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3358",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3358).",
+    "clearances24m": 26,
+    "recalls24m": 24,
+    "recallRatioPct": 92.3,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FOZ",
+    "deviceName": "Catheter, Intravascular, Therapeutic, Short-Term Less Than 30 Days",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5200).",
+    "clearances24m": 25,
+    "recalls24m": 18,
+    "recallRatioPct": 72,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Global Medikit",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HAW",
+    "deviceName": "Neurological Stereotaxic Instrument",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.4560",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Neurology (21 CFR 882.4560).",
+    "clearances24m": 25,
+    "recalls24m": 16,
+    "recallRatioPct": 64,
+    "medianReviewDays": 128,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Stryker",
+        "count": 2
+      },
+      {
+        "name": "Inomed Medizintechnik",
+        "count": 1
+      },
+      {
+        "name": "Medtronic",
+        "count": 1
+      },
+      {
+        "name": "Medivis",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KNW",
+    "deviceName": "Instrument, Biopsy",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1075",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.1075).",
+    "clearances24m": 25,
+    "recalls24m": 9,
+    "recallRatioPct": 36,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Teleflex",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KPR",
+    "deviceName": "System, X-Ray, Stationary",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1680",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1680).",
+    "clearances24m": 25,
+    "recalls24m": 15,
+    "recallRatioPct": 60,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MBH",
+    "deviceName": "Prosthesis, Knee, Patello/Femorotibial, Semi-Constrained, Uncemented, Porous, Coated, Polymer/Metal/Polymer",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3565",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3565).",
+    "clearances24m": 25,
+    "recalls24m": 15,
+    "recallRatioPct": 60,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MQL",
+    "deviceName": "Media, Reproductive",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.6180",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Obstetrics/Gynecology (21 CFR 884.6180).",
+    "clearances24m": 25,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Fertipro",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OBP",
+    "deviceName": "Transcranial Magnetic Stimulator",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.5805",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A transcranial magnetic stimulator is a device that delivers brief duration, rapidly alternating, or pulsed, magnetic fields to induce electrical currents that are directed at spatially discrete regions of the cerebral cortex for the treatment of major depressive disorder.",
+    "clearances24m": 25,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 147,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OMP",
+    "deviceName": "Negative Pressure Wound Therapy Powered Suction Pump",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4780",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "For wound management via application of continual or intermittent negative pressure to the wound for removal of fluids, including wound exudate, irrigation fluids, and infectious materials. The Device is indicated for management of chronic, acute, traumatic, subacute and dehisced wounds, partial-thickness burns, ulcers (such as diabetic or pressure), flaps and grafts.",
+    "clearances24m": 25,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 133,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Smith+Nephew",
+        "count": 2
+      },
+      {
+        "name": "Bechtel",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FAJ",
+    "deviceName": "Cystoscope And Accessories, Flexible/Rigid",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To examine and perform procedures within the urinary tract. For reusable, flexible endoscopes in this product code, validated reprocessing instructions and reprocessing validation data must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 24,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 112,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Hunan Endoso Life",
+        "count": 1
+      },
+      {
+        "name": "Strauss Surgical",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FPA",
+    "deviceName": "Set, Administration, Intravascular",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5440",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5440).",
+    "clearances24m": 24,
+    "recalls24m": 173,
+    "recallRatioPct": 720.8,
+    "medianReviewDays": 266,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Unomedical A",
+        "count": 1
+      },
+      {
+        "name": "B Braun",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FRG",
+    "deviceName": "Wrap, Sterilization",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.6850",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.6850).",
+    "clearances24m": 24,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MYN",
+    "deviceName": "Analyzer, Medical Image",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2070",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "For information on the MYN device, please see: https://www.federalregister.gov/documents/2020/01/22/2020-00494/radiology-devices-reclassification-of-medical-image-analyzers",
+    "clearances24m": 24,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Dentsply Sirona",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EZD",
+    "deviceName": "Catheter, Straight",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5130",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5130).",
+    "clearances24m": 23,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Coloplast",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FED",
+    "deviceName": "Endoscopic Access Overtube, Gastroenterology-Urology",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To facilitate passage and aid advancement of endoscopes into the body, especially in cases of repeated intubation.",
+    "clearances24m": 23,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JKA",
+    "deviceName": "Tubes, Vials, Systems, Serum Separators, Blood Collection",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.1675",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Chemistry (21 CFR 862.1675).",
+    "clearances24m": 23,
+    "recalls24m": 18,
+    "recallRatioPct": 78.3,
+    "medianReviewDays": 169,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Avia Vascular",
+        "count": 1
+      },
+      {
+        "name": "Cmt Health Pte",
+        "count": 1
+      },
+      {
+        "name": "Sol Millennium",
+        "count": 1
+      },
+      {
+        "name": "BD (Becton Dickinson)",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MOS",
+    "deviceName": "Coil, Magnetic Resonance, Specialty",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1000",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1000).",
+    "clearances24m": 23,
+    "recalls24m": 16,
+    "recallRatioPct": 69.6,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QDQ",
+    "deviceName": "Radiological Computer Assisted Detection/Diagnosis Software For Lesions Suspicious For Cancer",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2090",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A radiological computer assisted detection and diagnostic software for suspected lesions is an image processing device intended to aid in the detection, localization, and characterization of lesions suspicious for cancer on acquired medical images (e.g., mammography , MR, CT, ultrasound, radiography). The device detects, identifies and characterizes lesions suspicious for cancer based on features or information extracted from the images, and may provide information about the presence, location, and characteristics of the lesion to the user. Primary diagnostic and patient management decisions are made by the clinical user.",
+    "clearances24m": 23,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Beamworks",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HRX",
+    "deviceName": "Arthroscope",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.1100",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Validated reprocessing instructions and reprocessing validation data for this device type must be included in a 510(k) submission if the device is reusable and has specific design features (please refer to Table 2 of 82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JOW",
+    "deviceName": "Sleeve, Limb, Compressible",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.5800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.5800).",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Tactile",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JWY",
+    "deviceName": "Manual Antimicrobial Susceptibility Test Systems",
+    "deviceClass": "2",
+    "medicalSpecialty": "Microbiology",
+    "regulationNumber": "866.1640",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Microbiology (21 CFR 866.1640).",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KDI",
+    "deviceName": "Dialyzer, High Permeability With Or Without Sealed Dialysate System",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5860",
+    "implantFlag": false,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5860).",
+    "clearances24m": 22,
+    "recalls24m": 36,
+    "recallRatioPct": 163.6,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Fresenius Care Renal",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KIF",
+    "deviceName": "Resin, Root Canal Filling",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3820",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3820).",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Bcs Device Pte",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KRD",
+    "deviceName": "Device, Vascular, For Promoting Embolization",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.3300",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.3300).",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OAS",
+    "deviceName": "X-Ray, Tomography, Computed, Dental",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1750",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Produce cross-sectional diagnostic x-ray images of the intra-oral tissue and teeth.",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "SBF",
+    "deviceName": "Orthopedic Augmented Reality",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.4560",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "An orthopedic augmented reality device provides visual guidance during orthopedic procedures, where the use of stereotaxic navigation is utilized. Visual guidance is displayed as augmented reality stereoscopic images to intraoperatively augment the users field of view.",
+    "clearances24m": 22,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 147,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FGE",
+    "deviceName": "Stents, Drains And Dilators For The Biliary Ducts",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5010",
+    "implantFlag": true,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5010).",
+    "clearances24m": 21,
+    "recalls24m": 33,
+    "recallRatioPct": 157.1,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FLL",
+    "deviceName": "Continuous Measurement Thermometer",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.2910",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A continuous measurement thermometer is a clinical electronic thermometer indicated to measure the body or skin temperature of a person continuously or in specified intervals. Under this regulation, this product code represents non-exempt devices. For more information, see 90 FR 25889, available at https://www.govinfo.gov/content/pkg/FR-2025-06-18/pdf/2025-11207.pdf.",
+    "clearances24m": 21,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MAI",
+    "deviceName": "Fastener, Fixation, Biodegradable, Soft Tissue",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3030",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3030).",
+    "clearances24m": 21,
+    "recalls24m": 9,
+    "recallRatioPct": 42.9,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Surgical Fusion",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MNR",
+    "deviceName": "Ventilatory Effort Recorder",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.2375",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.2375).",
+    "clearances24m": 21,
+    "recalls24m": 1,
+    "recallRatioPct": 4.8,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Natus",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MWI",
+    "deviceName": "Monitor, Physiological, Patient (Without Arrhythmia Detection Or Alarms)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.2300",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.2300).",
+    "clearances24m": 21,
+    "recalls24m": 23,
+    "recallRatioPct": 109.5,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Analog",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "PKL",
+    "deviceName": "Hemostatic Metal Clip For The Gi Tract",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.4400",
+    "implantFlag": true,
+    "lifeSustainFlag": true,
+    "definition": "Clip placement within the gastrointestinal (GI) tract for the purpose of endoscopic marking, hemostasis for mucosal/sub-mucosal defects, bleeding ulcers, arteries, polyps, diverticula in the colon, prophylactic clipping, anchoring feeding tubes, supplemental closure method of luminal perforations.",
+    "clearances24m": 21,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QKB",
+    "deviceName": "Radiological Image Processing Software For Radiation Therapy",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To provide semi-automatic or fully-automated radiological image processing and analysis tools for radiation therapy. Software implementing artificial intelligence (AI) including nonadaptive machine learning algorithms trained with clinical and/or artificial radiological images. In these devices, the algorithm training images typically impact device performance. AI based radiological image processing software is intended to be used in the workflow of radiation therapy. Adaptive AI algorithms are not within the scope of this product code. Primary radiation dose calculation or plan optimization for treatment planning are not within scope of this product code.",
+    "clearances24m": 21,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "CAW",
+    "deviceName": "Generator, Oxygen, Portable",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5440",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5440).",
+    "clearances24m": 20,
+    "recalls24m": 9,
+    "recallRatioPct": 45,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "EMA",
+    "deviceName": "Cement, Dental",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3275",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3275).",
+    "clearances24m": 20,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FDS",
+    "deviceName": "Gastroscope And Accessories, Flexible/Rigid",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To examine or perform procedures in the stomach. For reusable, flexible endoscopes in this product code, validated reprocessing instructions and reprocessing validation data must be included in a 510(k) submission (82 FR 26807, available at https://www.gpo.gov/fdsys/pkg/FR-2017-06-09/pdf/2017-12007.pdf).",
+    "clearances24m": 20,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FMK",
+    "deviceName": "Single Use Only Blood Lancet With An Integral Sharps Injury Prevention Feature",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4850",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A disposable blood lancet intended for a single use that is comprised of a single use blade attached to a solid, non-reusable base (including an integral sharps injury prevention feature) that is used to puncture the skin to obtain a drop of blood for diagnostic purposes. The integral sharps injury prevention feature allows the device to be used once and then renders it inoperable and incapable of further use.",
+    "clearances24m": 20,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Sterilance Suzhou",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JOJ",
+    "deviceName": "Indicator, Physical/Chemical Sterilization Process",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.2800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.2800).",
+    "clearances24m": 20,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Ibt Scientific",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KTT",
+    "deviceName": "Appliance, Fixation, Nail/Blade/Plate Combination, Multiple Component",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3030",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3030).",
+    "clearances24m": 20,
+    "recalls24m": 13,
+    "recallRatioPct": 65,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DPS",
+    "deviceName": "Electrocardiograph",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.2340",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.2340).",
+    "clearances24m": 19,
+    "recalls24m": 17,
+    "recallRatioPct": 89.5,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Monebo",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MQB",
+    "deviceName": "Solid State X-Ray Imager (Flat Panel/Digital Imager)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1680",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1680).",
+    "clearances24m": 19,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MRW",
+    "deviceName": "System, Facet Screw Spinal Device",
+    "deviceClass": "U",
+    "medicalSpecialty": "Multi-Specialty / General Devices",
+    "regulationNumber": "N/A",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class U medical device under Multi-Specialty / General Devices.",
+    "clearances24m": 19,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 269,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "PBX",
+    "deviceName": "Massager, Vacuum, Radio Frequency Induced Heat",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4400",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Generates heat in body tissues for minor relief of minor aches and pain. Mechanical massaging to provide a temporary reduction in the appearance of cellulite.",
+    "clearances24m": 19,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QFG",
+    "deviceName": "Alternate Controller Enabled Insulin Infusion Pump",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "880.5730",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "An alternate controller enabled insulin infusion pump (ACE insulin pump) is a device intended for the infusion of insulin into a patient. The ACE insulin pump may include basal and bolus drug delivery at set or variable rates. ACE insulin pumps are designed to reliably and securely communicate with external devices, such as automated insulin dosing systems, to allow insulin delivery commands to be received, executed, and confirmed. ACE insulin pumps are intended to be used both alone and in conjunction with digitally connected medical devices for the purpose of insulin delivery.",
+    "clearances24m": 19,
+    "recalls24m": 22,
+    "recallRatioPct": 115.8,
+    "medianReviewDays": 53,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Tandem Diabetes Care",
+        "count": 2
+      },
+      {
+        "name": "Medtronic",
+        "count": 1
+      },
+      {
+        "name": "Deka Research And",
+        "count": 1
+      },
+      {
+        "name": "Beta Bionics",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BTA",
+    "deviceName": "Pump, Portable, Aspiration (Manual Or Powered)",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4780",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.4780).",
+    "clearances24m": 18,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FYA",
+    "deviceName": "Gown, Surgical",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4040",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.4040).",
+    "clearances24m": 18,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JAQ",
+    "deviceName": "System, Applicator, Radionuclide, Remote-Controlled",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.5700",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.5700).",
+    "clearances24m": 18,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LHI",
+    "deviceName": "Set, I.V. Fluid Transfer",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5440",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5440).",
+    "clearances24m": 18,
+    "recalls24m": 9,
+    "recallRatioPct": 50,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "West Pharma Services",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MOF",
+    "deviceName": "Guide, Wire, Catheter, Neurovasculature",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1330",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1330).",
+    "clearances24m": 18,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DWF",
+    "deviceName": "Catheter, Cannula And Tubing, Vascular, Cardiopulmonary Bypass",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.4210",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.4210).",
+    "clearances24m": 17,
+    "recalls24m": 39,
+    "recallRatioPct": 229.4,
+    "medianReviewDays": 44,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Angiodynamics",
+        "count": 1
+      },
+      {
+        "name": "Medtronic",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KLE",
+    "deviceName": "Agent, Tooth Bonding, Resin",
+    "deviceClass": "2",
+    "medicalSpecialty": "Dental",
+    "regulationNumber": "872.3200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Dental (21 CFR 872.3200).",
+    "clearances24m": 17,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NFT",
+    "deviceName": "Test, Amphetamine, Over The Counter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Toxicology",
+    "regulationNumber": "862.3100",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Toxicology (21 CFR 862.3100).",
+    "clearances24m": 17,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 134,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NGL",
+    "deviceName": "Test, Opiates, Over The Counter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Toxicology",
+    "regulationNumber": "862.3650",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Toxicology (21 CFR 862.3650).",
+    "clearances24m": 17,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 134,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "PGY",
+    "deviceName": "Display, Diagnostic Radiology",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2050",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "The device is intended for use in displaying radiological images for review, analysis, and diagnosis by trained medical practitioners.",
+    "clearances24m": 17,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QJI",
+    "deviceName": "Interoperable Automated Glycemic Controller",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.1356",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "An interoperable automated glycemic controller is a device intended to automatically calculate drug doses based on inputs such as glucose and other relevant physiological parameters, and to command the delivery of such drug doses from a connected infusion pump. Interoperable automated glycemic controllers are designed to reliably and securely communicate with digitally connected devices to allow drug delivery commands to be sent, received, executed, and confirmed. Interoperable automated glycemic controllers are intended to be used in conjunction with digitally connected devices for the purpose of maintaining glycemic control.",
+    "clearances24m": 17,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 142,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "CBK",
+    "deviceName": "Ventilator, Continuous, Facility Use",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5895",
+    "implantFlag": false,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5895).",
+    "clearances24m": 16,
+    "recalls24m": 60,
+    "recallRatioPct": 375,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HIH",
+    "deviceName": "Hysteroscope (And Accessories)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.1690",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Obstetrics/Gynecology (21 CFR 884.1690).",
+    "clearances24m": 16,
+    "recalls24m": 7,
+    "recallRatioPct": 43.8,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KNS",
+    "deviceName": "Unit, Electrosurgical, Endoscopic (With Or Without Accessories)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.4300",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.4300).",
+    "clearances24m": 16,
+    "recalls24m": 61,
+    "recallRatioPct": 381.3,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KNT",
+    "deviceName": "Tubes, Gastrointestinal (And Accessories)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5980",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5980).",
+    "clearances24m": 16,
+    "recalls24m": 50,
+    "recallRatioPct": 312.5,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NEU",
+    "deviceName": "Marker, Radiographic, Implantable",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4300",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.4300).",
+    "clearances24m": 16,
+    "recalls24m": 8,
+    "recallRatioPct": 50,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "POK",
+    "deviceName": "Computer-Assisted Diagnostic Software For Lesions Suspicious For Cancer",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.2060",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Assist users in characterizing lesions identified on acquired medical images",
+    "clearances24m": 16,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Deep Breathe",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BTT",
+    "deviceName": "Humidifier, Respiratory Gas, (Direct Patient Interface)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5450",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5450).",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FRC",
+    "deviceName": "Indicator, Biological Sterilization Process",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.2800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.2800).",
+    "clearances24m": 15,
+    "recalls24m": 11,
+    "recallRatioPct": 73.3,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FRN",
+    "deviceName": "Pump, Infusion",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5725",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5725).",
+    "clearances24m": 15,
+    "recalls24m": 97,
+    "recallRatioPct": 646.7,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KPI",
+    "deviceName": "Stimulator, Electrical, Non-Implantable, For Incontinence",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5320",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5320).",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LCX",
+    "deviceName": "Kit, Test, Pregnancy, Hcg, Over The Counter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.1155",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Chemistry (21 CFR 862.1155).",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 142,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NBW",
+    "deviceName": "System, Test, Blood Glucose, Over The Counter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.1345",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Chemistry (21 CFR 862.1345).",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 212,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Changsha Sinocare",
+        "count": 1
+      },
+      {
+        "name": "Eps Bio",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ODC",
+    "deviceName": "Endoscope Channel Accessory",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "To give the endoscope channel additional or improved functionality.",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "PSY",
+    "deviceName": "Whole Slide Imaging System",
+    "deviceClass": "2",
+    "medicalSpecialty": "Pathology",
+    "regulationNumber": "864.3700",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "The whole slide imaging system is an automated digital slide creation, viewing, and management system intended as an aid to the pathologist to review and interpret digital images of surgical pathology slides prepared from formalin-fixed, paraffin-embedded (FFPE) tissue. The system generates digital images that would otherwise be appropriate for manual visualization by conventional brightfield microscopy. The whole slide imaging system is not intended for use with slides prepared from frozen tissue, cytology, and non-FFPE hematopathology specimens (e.g., peripheral blood smear).",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 134,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "QNP",
+    "deviceName": "Gastrointestinal Lesion Software Detection System",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1520",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "A gastrointestinal lesion software detection system is a computer-assisted detection device used in conjunction with endoscopy for the detection of abnormal lesions in the gastrointestinal tract. This device with advanced software algorithms brings attention to images to aid in the detection of lesions. The device may contain hardware to support interfacing with an endoscope.",
+    "clearances24m": 15,
+    "recalls24m": 0,
+    "recallRatioPct": 0,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "LRO",
+    "deviceName": "General Surgery Tray",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4370",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance",
+    "clearances24m": 18,
+    "recalls24m": 233,
+    "recallRatioPct": 1294.4,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Avid",
+        "count": 2
+      },
+      {
+        "name": "Cardinal Health 200",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KDD",
+    "deviceName": "Kit, Surgical Instrument, Disposable",
+    "deviceClass": "1",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 1 medical device under General, Plastic Surgery (21 CFR 878.4800).",
+    "clearances24m": 18,
+    "recalls24m": 199,
+    "recallRatioPct": 1105.6,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OEZ",
+    "deviceName": "Cardiovascular Procedure Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 114,
+    "recallRatioPct": 633.3,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cardinal Health 200",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OJH",
+    "deviceName": "Orthopedic Tray",
+    "deviceClass": "1",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.4800",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, Guidance entitled, Convenience Kits Interim Regulatory Guidance, found at www.fda.gov/cdrh/ode/convkit.html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 112,
+    "recallRatioPct": 622.2,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DQO",
+    "deviceName": "Catheter, Intravascular, Diagnostic",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1200).",
+    "clearances24m": 18,
+    "recalls24m": 79,
+    "recallRatioPct": 438.9,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BRY",
+    "deviceName": "Cabinet, Table And Tray, Anesthesia",
+    "deviceClass": "1",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.6100",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 1 medical device under Anesthesiology (21 CFR 868.6100).",
+    "clearances24m": 18,
+    "recalls24m": 77,
+    "recallRatioPct": 427.8,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KCY",
+    "deviceName": "Tourniquet, Pneumatic",
+    "deviceClass": "1",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.5910",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 1 medical device under General, Plastic Surgery (21 CFR 878.5910).",
+    "clearances24m": 18,
+    "recalls24m": 72,
+    "recallRatioPct": 400,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JJE",
+    "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
+    "deviceClass": "1",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.2160",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 1 medical device under Clinical Chemistry (21 CFR 862.2160).",
+    "clearances24m": 18,
+    "recalls24m": 70,
+    "recallRatioPct": 388.9,
+    "medianReviewDays": 142,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OES",
+    "deviceName": "Cardiac Catheterization Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1200",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 64,
+    "recallRatioPct": 355.6,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cardinal Health 200",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "DSY",
+    "deviceName": "Prosthesis, Vascular Graft, Of 6mm And Greater Diameter",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.3450",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.3450).",
+    "clearances24m": 18,
+    "recalls24m": 57,
+    "recallRatioPct": 316.7,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BSZ",
+    "deviceName": "Gas-Machine, Anesthesia",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5160",
+    "implantFlag": false,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5160).",
+    "clearances24m": 18,
+    "recalls24m": 55,
+    "recallRatioPct": 305.6,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "CHL",
+    "deviceName": "Electrode Measurement, Blood-Gases (Pco2, Po2) And Blood Ph",
+    "deviceClass": "2",
+    "medicalSpecialty": "Clinical Chemistry",
+    "regulationNumber": "862.1120",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Clinical Chemistry (21 CFR 862.1120).",
+    "clearances24m": 18,
+    "recalls24m": 52,
+    "recallRatioPct": 288.9,
+    "medianReviewDays": 142,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FDE",
+    "deviceName": "Laparoscopy Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.1500",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, Guidance entitled, Convenience Kits Interim Regulatory Guidance, found at www.fda.gov/cdrh/ode/convkit.html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 51,
+    "recallRatioPct": 283.3,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OJG",
+    "deviceName": "Neurological Tray",
+    "deviceClass": "1",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.4525",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at http://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/ucm080217.pdf. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 50,
+    "recallRatioPct": 277.8,
+    "medianReviewDays": 147,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OGR",
+    "deviceName": "Ear, Nose, And Throat Surgical Tray",
+    "deviceClass": "1",
+    "medicalSpecialty": "Ear, Nose, Throat",
+    "regulationNumber": "874.4420",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance",
+    "clearances24m": 18,
+    "recalls24m": 47,
+    "recallRatioPct": 261.1,
+    "medianReviewDays": 134,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KRA",
+    "deviceName": "Catheter, Continuous Flush",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1210",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Cardiovascular (21 CFR 870.1210).",
+    "clearances24m": 18,
+    "recalls24m": 43,
+    "recallRatioPct": 238.9,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Boston Scientific",
+        "count": 10
+      },
+      {
+        "name": "Terumo Clinical Supply",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ONB",
+    "deviceName": "Closed Antineoplastic And Hazardous Drug Reconstitution And Transfer System",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5440",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Reconstitute and transfer antineoplastic and other hazardous drugs in healthcare setting indicated to reduce exposure of healthcare personnel to chemotherapy agents in healthcare setting.",
+    "clearances24m": 18,
+    "recalls24m": 43,
+    "recallRatioPct": 238.9,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HNN",
+    "deviceName": "Knife, Ophthalmic",
+    "deviceClass": "1",
+    "medicalSpecialty": "Ophthalmic",
+    "regulationNumber": "886.4350",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 1 medical device under Ophthalmic (21 CFR 886.4350).",
+    "clearances24m": 18,
+    "recalls24m": 40,
+    "recallRatioPct": 222.2,
+    "medianReviewDays": 271,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OZD",
+    "deviceName": "Temporary Non-Roller Type Left Heart Support Blood Pump",
+    "deviceClass": "3",
+    "medicalSpecialty": "Multi-Specialty / General Devices",
+    "regulationNumber": "N/A",
+    "implantFlag": false,
+    "lifeSustainFlag": true,
+    "definition": "A blood pump that provides temporary full or partial left heart support",
+    "clearances24m": 18,
+    "recalls24m": 40,
+    "recallRatioPct": 222.2,
+    "medianReviewDays": 269,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Johnson & Johnson MedTech",
+        "count": 3
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ITX",
+    "deviceName": "Transducer, Ultrasonic, Diagnostic",
+    "deviceClass": "2",
+    "medicalSpecialty": "Radiology",
+    "regulationNumber": "892.1570",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Radiology (21 CFR 892.1570).",
+    "clearances24m": 18,
+    "recalls24m": 39,
+    "recallRatioPct": 216.7,
+    "medianReviewDays": 156,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OEQ",
+    "deviceName": "Angiography/Angioplasty Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1650",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 39,
+    "recallRatioPct": 216.7,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cardinal Health 200",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OHD",
+    "deviceName": "Gynecological Laparoscopic Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.1720",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the may 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at www.Fda.Gov/cdrh/ode/convkit.Html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 39,
+    "recallRatioPct": 216.7,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "NLH",
+    "deviceName": "Catheter, Recording, Electrode, Reprocessed",
+    "deviceClass": "2",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.1220",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "Reprocessing validation data for this device type must be included in a 510(k) submission. (70 FR 56911, available at https://www.govinfo.gov/content/pkg/FR-2005-09-29/pdf/05-19510.pdf).",
+    "clearances24m": 18,
+    "recalls24m": 38,
+    "recallRatioPct": 211.1,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "FMG",
+    "deviceName": "Stopcock, I.V. Set",
+    "deviceClass": "2",
+    "medicalSpecialty": "General Hospital",
+    "regulationNumber": "880.5440",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General Hospital (21 CFR 880.5440).",
+    "clearances24m": 18,
+    "recalls24m": 37,
+    "recallRatioPct": 205.6,
+    "medianReviewDays": 245,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "KRO",
+    "deviceName": "Prosthesis, Knee, Femorotibial, Constrained, Cemented, Metal/Polymer",
+    "deviceClass": "2",
+    "medicalSpecialty": "Orthopedic",
+    "regulationNumber": "888.3510",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Orthopedic (21 CFR 888.3510).",
+    "clearances24m": 18,
+    "recalls24m": 37,
+    "recallRatioPct": 205.6,
+    "medianReviewDays": 79,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OKV",
+    "deviceName": "Obstetrical Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.4520",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, Guidance entitled, Convenience Kits Interim Regulatory Guidance, found at www.fda.gov/cdrh/ode/convkit.html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance",
+    "clearances24m": 18,
+    "recalls24m": 37,
+    "recallRatioPct": 205.6,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HBE",
+    "deviceName": "Drills, Burrs, Trephines & Accessories (Simple, Powered)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Neurology",
+    "regulationNumber": "882.4310",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Neurology (21 CFR 882.4310).",
+    "clearances24m": 18,
+    "recalls24m": 35,
+    "recallRatioPct": 194.4,
+    "medianReviewDays": 147,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "OJK",
+    "deviceName": "Eye Tray",
+    "deviceClass": "2",
+    "medicalSpecialty": "Ophthalmic",
+    "regulationNumber": "886.4790",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, guidance entitled, convenience kits interim regulatory guidance, found at http://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/ucm080217.pdf. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance.",
+    "clearances24m": 18,
+    "recalls24m": 35,
+    "recallRatioPct": 194.4,
+    "medianReviewDays": 271,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MLS",
+    "deviceName": "Labor And Delivery Kit",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.4530",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This product code has been established in accordance with the May 20, 1997, Guidance entitled, Convenience Kits Interim Regulatory Guidance, found at www.fda.gov/cdrh/ode/convkit.html. This type of convenience kit, as listed in the guidance above, is under enforcement discretion, and does not require a premarket notification (510(k)) to market if it meets all criteria in the guidance",
+    "clearances24m": 18,
+    "recalls24m": 34,
+    "recallRatioPct": 188.9,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "Cardinal Health 200",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "BTO",
+    "deviceName": "Tube, Tracheostomy (W/Wo Connector)",
+    "deviceClass": "2",
+    "medicalSpecialty": "Anesthesiology",
+    "regulationNumber": "868.5800",
+    "implantFlag": false,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Anesthesiology (21 CFR 868.5800).",
+    "clearances24m": 18,
+    "recalls24m": 33,
+    "recallRatioPct": 183.3,
+    "medianReviewDays": 242,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "JTN",
+    "deviceName": "Susceptibility Test Discs, Antimicrobial",
+    "deviceClass": "2",
+    "medicalSpecialty": "Microbiology",
+    "regulationNumber": "866.1620",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under Microbiology (21 CFR 866.1620).",
+    "clearances24m": 18,
+    "recalls24m": 33,
+    "recallRatioPct": 183.3,
+    "medianReviewDays": 90,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MKJ",
+    "deviceName": "Automated External Defibrillators (Non-Wearable)",
+    "deviceClass": "3",
+    "medicalSpecialty": "Cardiovascular",
+    "regulationNumber": "870.5310",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "This device is a non-wearable prescription use only aed. These are devices that include automated external defibrillation. Automated external defibrillators use external pad-type electrodes to sense, detect, classify and treat (with an electrical shock) ventricular fibrillation. These devices are intended to be used on suspected victims of sudden cardiac arrest. A person in cardiac arrest is unresponsive and is not breathing normally. The device can be sold with prescription only.",
+    "clearances24m": 18,
+    "recalls24m": 32,
+    "recallRatioPct": 177.8,
+    "medianReviewDays": 154,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "ESW",
+    "deviceName": "Prosthesis, Esophageal",
+    "deviceClass": "2",
+    "medicalSpecialty": "General, Plastic Surgery",
+    "regulationNumber": "878.3610",
+    "implantFlag": true,
+    "lifeSustainFlag": false,
+    "definition": "FDA regulated Class 2 medical device under General, Plastic Surgery (21 CFR 878.3610).",
+    "clearances24m": 18,
+    "recalls24m": 31,
+    "recallRatioPct": 172.2,
+    "medianReviewDays": 96,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "HEB",
+    "deviceName": "Tampon, Menstrual, Unscented",
+    "deviceClass": "2",
+    "medicalSpecialty": "Obstetrics/Gynecology",
+    "regulationNumber": "884.5470",
+    "implantFlag": false,
+    "lifeSustainFlag": false,
+    "definition": "An unscented menstrual tampon is a plug made of cellulosic or synthetic material that is inserted into the vagina and used to absorb menstrual fluid or other vaginal discharge.",
+    "clearances24m": 18,
+    "recalls24m": 30,
+    "recallRatioPct": 166.7,
+    "medianReviewDays": 140,
+    "globalMedianDays": 134,
+    "topOems": [
+      {
+        "name": "The Procter Gamble",
+        "count": 1
+      }
+    ],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  },
+  {
+    "productCode": "MSD",
+    "deviceName": "Catheter, Hemodialysis, Implanted",
+    "deviceClass": "2",
+    "medicalSpecialty": "Gastroenterology, Urology",
+    "regulationNumber": "876.5540",
+    "implantFlag": true,
+    "lifeSustainFlag": true,
+    "definition": "FDA regulated Class 2 medical device under Gastroenterology, Urology (21 CFR 876.5540).",
+    "clearances24m": 18,
+    "recalls24m": 30,
+    "recallRatioPct": 166.7,
+    "medianReviewDays": 105,
+    "globalMedianDays": 134,
+    "topOems": [],
+    "wave": 1,
+    "indexedStatus": "wave1_published"
+  }
+]
