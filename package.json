@@ -1,0 +1,29 @@
+{
+  "name": "openfda-product-code-benchmarks",
+  "version": "1.0.0",
+  "description": "CC0 FDA 510(k) review-time, clearance, and recall benchmark dataset + CLI lookup by 3-letter FDA product code.",
+  "type": "module",
+  "license": "CC0-1.0",
+  "homepage": "https://medsignalwatch.com/benchmarks/510k-review-times",
+  "bin": {
+    "openfda-code": "./bin/openfda-code-lookup.mjs"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "fda",
+    "510k",
+    "openfda",
+    "medtech",
+    "medical-devices",
+    "regulatory-affairs",
+    "cdrh"
+  ]
+}
