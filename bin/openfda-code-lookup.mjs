@@ -18,7 +18,7 @@ if (!codeArg) {
 
 const match = hubs.find(h => h.productCode === codeArg);
 if (!match) {
-  console.error(`Code ${codeArg} not in local Wave-1 snapshot. Check https://medsignalwatch.com/code/${codeArg}`);
+  console.error(`Code ${codeArg} not in local ${hubs.length}-code snapshot. Check https://medsignalwatch.com/code/${codeArg}`);
   process.exit(1);
 }
 
@@ -33,6 +33,7 @@ console.log(JSON.stringify({
   recallRatioPct: match.recallRatioPct,
   medianReviewDays: match.medianReviewDays,
   globalMedianDays: match.globalMedianDays,
+  topOems: match.topOems || [],
   canonicalUrl: `https://medsignalwatch.com/code/${match.productCode}`
 }, null, 2));
 
