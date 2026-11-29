@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T19:11:46.031Z",
+  "generatedAt": "2026-11-29T16:44:55.399Z",
   "globalMedianReviewDays": 134,
   "sample510kAnalyzed": 300,
   "sampleRecallsAnalyzed": 100,
-  "totalWave1Hubs": 180,
+  "totalWave1Hubs": 500,
   "panelBenchmarks": [
     {
       "panel": "Ophthalmic",
@@ -147,16 +147,16 @@
       "deviceName": "General Surgery Tray",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 233,
-      "clearances24m": 18,
-      "recallRatioPct": 1294.4
+      "clearances24m": 4,
+      "recallRatioPct": 5825
     },
     {
       "productCode": "KDD",
       "deviceName": "Kit, Surgical Instrument, Disposable",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 199,
-      "clearances24m": 18,
-      "recallRatioPct": 1105.6
+      "clearances24m": 4,
+      "recallRatioPct": 4975
     },
     {
       "productCode": "FPA",
@@ -179,16 +179,16 @@
       "deviceName": "Cardiovascular Procedure Kit",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 114,
-      "clearances24m": 18,
-      "recallRatioPct": 633.3
+      "clearances24m": 4,
+      "recallRatioPct": 2850
     },
     {
       "productCode": "OJH",
       "deviceName": "Orthopedic Tray",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 112,
-      "clearances24m": 18,
-      "recallRatioPct": 622.2
+      "clearances24m": 4,
+      "recallRatioPct": 2800
     },
     {
       "productCode": "JWH",
@@ -243,16 +243,16 @@
       "deviceName": "Catheter, Intravascular, Diagnostic",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 79,
-      "clearances24m": 18,
-      "recallRatioPct": 438.9
+      "clearances24m": 9,
+      "recallRatioPct": 877.8
     },
     {
       "productCode": "BRY",
       "deviceName": "Cabinet, Table And Tray, Anesthesia",
       "medicalSpecialty": "Anesthesiology",
       "recalls24m": 77,
-      "clearances24m": 18,
-      "recallRatioPct": 427.8
+      "clearances24m": 4,
+      "recallRatioPct": 1925
     },
     {
       "productCode": "LLZ",
@@ -267,8 +267,8 @@
       "deviceName": "Tourniquet, Pneumatic",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 72,
-      "clearances24m": 18,
-      "recallRatioPct": 400
+      "clearances24m": 4,
+      "recallRatioPct": 1800
     },
     {
       "productCode": "IZL",
@@ -283,16 +283,16 @@
       "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
       "medicalSpecialty": "Clinical Chemistry",
       "recalls24m": 70,
-      "clearances24m": 18,
-      "recallRatioPct": 388.9
+      "clearances24m": 4,
+      "recallRatioPct": 1750
     },
     {
       "productCode": "OES",
       "deviceName": "Cardiac Catheterization Kit",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 64,
-      "clearances24m": 18,
-      "recallRatioPct": 355.6
+      "clearances24m": 4,
+      "recallRatioPct": 1600
     },
     {
       "productCode": "KNS",
@@ -323,8 +323,8 @@
       "deviceName": "Prosthesis, Vascular Graft, Of 6mm And Greater Diameter",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 57,
-      "clearances24m": 18,
-      "recallRatioPct": 316.7
+      "clearances24m": 8,
+      "recallRatioPct": 712.5
     },
     {
       "productCode": "DYB",
@@ -339,24 +339,24 @@
       "deviceName": "Gas-Machine, Anesthesia",
       "medicalSpecialty": "Anesthesiology",
       "recalls24m": 55,
-      "clearances24m": 18,
-      "recallRatioPct": 305.6
+      "clearances24m": 4,
+      "recallRatioPct": 1375
     },
     {
       "productCode": "CHL",
       "deviceName": "Electrode Measurement, Blood-Gases (Pco2, Po2) And Blood Ph",
       "medicalSpecialty": "Clinical Chemistry",
       "recalls24m": 52,
-      "clearances24m": 18,
-      "recallRatioPct": 288.9
+      "clearances24m": 4,
+      "recallRatioPct": 1300
     },
     {
       "productCode": "FDE",
       "deviceName": "Laparoscopy Kit",
       "medicalSpecialty": "Gastroenterology, Urology",
       "recalls24m": 51,
-      "clearances24m": 18,
-      "recallRatioPct": 283.3
+      "clearances24m": 4,
+      "recallRatioPct": 1275
     },
     {
       "productCode": "KNT",
@@ -467,18 +467,116 @@
       "medianReviewDays": 105
     },
     {
-      "productCode": "JJE",
-      "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
-      "medicalSpecialty": "Clinical Chemistry",
-      "clearances24m": 18,
-      "medianReviewDays": 142
+      "productCode": "LON",
+      "deviceName": "System, Test, Automated, Antimicrobial Susceptibility, Short Incubation",
+      "medicalSpecialty": "Microbiology",
+      "clearances24m": 13,
+      "medianReviewDays": 92
     },
     {
-      "productCode": "MKJ",
-      "deviceName": "Automated External Defibrillators (Non-Wearable)",
+      "productCode": "PNN",
+      "deviceName": "Orthodontic Software",
+      "medicalSpecialty": "Dental",
+      "clearances24m": 12,
+      "medianReviewDays": 90
+    },
+    {
+      "productCode": "OMB",
+      "deviceName": "Automatic Event Detection Software For Full-Montage Electroencephalograph",
+      "medicalSpecialty": "Neurology",
+      "clearances24m": 11,
+      "medianReviewDays": 147
+    },
+    {
+      "productCode": "QFM",
+      "deviceName": "Radiological Computer-Assisted Prioritization Software For Lesions",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 11,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "BZQ",
+      "deviceName": "Monitor, Breathing Frequency",
+      "medicalSpecialty": "Anesthesiology",
+      "clearances24m": 10,
+      "medianReviewDays": 242
+    },
+    {
+      "productCode": "QKQ",
+      "deviceName": "Digital Pathology Image Viewing And Management Software",
+      "medicalSpecialty": "Pathology",
+      "clearances24m": 10,
+      "medianReviewDays": 134
+    },
+    {
+      "productCode": "CCK",
+      "deviceName": "Analyzer, Gas, Carbon-Dioxide, Gaseous-Phase",
+      "medicalSpecialty": "Anesthesiology",
+      "clearances24m": 9,
+      "medianReviewDays": 242
+    },
+    {
+      "productCode": "DRT",
+      "deviceName": "Monitor, Cardiac (Incl. Cardiotachometer & Rate Alarm)",
       "medicalSpecialty": "Cardiovascular",
-      "clearances24m": 18,
+      "clearances24m": 9,
       "medianReviewDays": 154
+    },
+    {
+      "productCode": "MUH",
+      "deviceName": "System, X-Ray, Extraoral Source, Digital",
+      "medicalSpecialty": "Dental",
+      "clearances24m": 9,
+      "medianReviewDays": 90
+    },
+    {
+      "productCode": "OLZ",
+      "deviceName": "Automatic Event Detection Software For Polysomnograph With Electroencephalograph",
+      "medicalSpecialty": "Neurology",
+      "clearances24m": 9,
+      "medianReviewDays": 147
+    },
+    {
+      "productCode": "QME",
+      "deviceName": "Software For Optical Camera-Based Measurement Of Pulse Rate, Heart Rate, Breathing Rate, And/Or Respiratory Rate",
+      "medicalSpecialty": "Cardiovascular",
+      "clearances24m": 9,
+      "medianReviewDays": 154
+    },
+    {
+      "productCode": "MUE",
+      "deviceName": "Full Field Digital, System, X-Ray, Mammographic",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 8,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "OXO",
+      "deviceName": "Image-Intensified Fluoroscopic X-Ray System, Mobile",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 8,
+      "medianReviewDays": 156
+    },
+    {
+      "productCode": "SAN",
+      "deviceName": "Automated Antimicrobial Susceptibility Test System For Positive Blood Culture Samples",
+      "medicalSpecialty": "Microbiology",
+      "clearances24m": 8,
+      "medianReviewDays": 90
+    },
+    {
+      "productCode": "QSM",
+      "deviceName": "System, Surgical, Computer Controlled Instrument, Remanufactured",
+      "medicalSpecialty": "Gastroenterology, Urology",
+      "clearances24m": 7,
+      "medianReviewDays": 105
+    },
+    {
+      "productCode": "JAA",
+      "deviceName": "System, X-Ray, Fluoroscopic, Image-Intensified",
+      "medicalSpecialty": "Radiology",
+      "clearances24m": 6,
+      "medianReviewDays": 156
     }
   ]
 }
