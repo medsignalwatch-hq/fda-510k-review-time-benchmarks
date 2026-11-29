@@ -2,7 +2,7 @@
 license: cc0-1.0
 language:
   - en
-pretty_name: FDA 510(k) Review-Time, Clearance & Recall Benchmarks by 3-Letter Product Code (2024-2026)
+pretty_name: FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)
 size_categories:
   - n<1K
 task_categories:
@@ -16,6 +16,7 @@ tags:
   - medtech
   - recalls
   - openfda
+  - mcp
 configs:
   - config_name: product_codes
     data_files:
@@ -27,22 +28,28 @@ configs:
         path: data/fda-510k-panel-benchmarks-2026.csv
 ---
 
-# FDA 510(k) Review-Time, Clearance & Recall Benchmarks by Product Code (2024–2026)
+# FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 Product Codes (2024–2026)
 
-An open **CC0-1.0** public-domain dataset and zero-dependency Node.js lookup utility indexing **180 active FDA 3-letter medical device product codes**, **24-month 510(k) clearance volumes**, **Class I/II/III recall counts**, **21 CFR regulation numbers**, and **empirical review-time medians** derived from official `api.fda.gov` and CDRH filings.
+An open **CC0-1.0** public-domain dataset, zero-dependency Node.js CLI lookup utility, and **Model Context Protocol (MCP) Server** indexing **500 active U.S. FDA 3-letter medical device product codes**, **24-month 510(k) clearance volumes**, **Class I/II/III recall counts**, **21 CFR regulation numbers**, **normalized parent OEMs**, and **empirical review-time medians** derived from official `api.fda.gov` and CDRH filings.
 
-- **Live Interactive Index & Product-Code Hubs:** https://medsignalwatch.com/
+> **About MedSignalWatch:** [MedSignalWatch](https://medsignalwatch.com/) is a B2B U.S. FDA CDRH regulatory intelligence and commercial surveillance platform providing daily `06:00 UTC` 510(k) clearance digests, automated FOIA 510(k) Summary PDF-drop `HEAD` alerts, FEI/Correspondent Phone BD triggers, and Class I/II/III recall monitoring (software platform, not a consumer medical-alert smartwatch).
+
+- **Live Interactive Index & 500 Product-Code Hubs:** https://medsignalwatch.com/
+- **Official CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24620045
+- **GitHub Source, CLI & MCP Server:** https://github.com/medsignalwatch-hq/fda-510k-review-time-benchmarks
 - **FDA 510(k) Review-Time Study (134-Day Global Median):** https://medsignalwatch.com/benchmarks/510k-review-times
 - **Digital, Imaging & AI/ML Software Clearances:** https://medsignalwatch.com/benchmarks/ai-software-devices
 - **Medical Device Recall Leaderboard:** https://medsignalwatch.com/benchmarks/recall-leaderboard
+- **OpenAPI 3.1 Specification:** https://medsignalwatch.com/openapi.json
 - **Public REST JSON Endpoint:** `https://medsignalwatch.com/api/v1/code/{3_LETTER_CODE}.json` (e.g., [QIH](https://medsignalwatch.com/api/v1/code/QIH.json), [LLZ](https://medsignalwatch.com/api/v1/code/LLZ.json))
+- **LLM & Agent Directory:** https://medsignalwatch.com/llms.txt
 
 ---
 
 ## Key Empirical Findings (2024–2026 Cohort)
 
-- **Global Median 510(k) Review Duration:** **134 calendar days** from FDA receipt date to Substantial Equivalence decision across active product codes.
-- **Specialty Panel Spread:** Median review times span more than **3.4x** across FDA review panels — from **79 days** in Orthopedic devices up to **245–271 days** in General Hospital, Hematology, and Ophthalmic devices.
+- **Global Median 510(k) Review Duration:** **134 calendar days** from FDA receipt date to Substantial Equivalence decision across active product codes (vs. the 90 "FDA-day" MDUFA goal that pauses during Additional Information holds).
+- **Specialty Panel Spread:** Median total calendar review times span more than **3.4x** across FDA review panels — from **79 days** in Orthopedic devices up to **245–271 days** in General Hospital, Hematology, and Ophthalmic devices.
 
 ### Median 510(k) Review Days by FDA Specialty Panel
 
@@ -82,8 +89,8 @@ Full recall ratio leaderboard: https://medsignalwatch.com/benchmarks/recall-lead
 
 | File | Rows | Description |
 | :--- | :---: | :--- |
-| `data/openfda-product-codes-wave1.csv` | 180 | 3-letter FDA product codes with 21 CFR citation, device class, specialty, 24m clearances, 24m recalls, recall-to-clearance %, and median review days. |
-| `data/openfda-product-codes-wave1.json` | 180 | Full JSON representation including normalized top parent OEMs per product code. |
+| `data/openfda-product-codes-wave1.csv` | 500 | 3-letter FDA product codes with 21 CFR citation, device class, specialty, 24m clearances, 24m recalls, recall-to-clearance %, and median review days. |
+| `data/openfda-product-codes-wave1.json` | 500 | Full JSON representation including official device definitions, implant/life-sustaining flags, and normalized top parent OEMs per product code. |
 | `data/fda-510k-panel-benchmarks-2026.csv` | 17 | FDA review panel median, minimum, and maximum calendar review days. |
 | `data/fda-510k-panel-benchmarks-2026.json` | — | Combined panel benchmarks, AI/software device cohort, and recall leaderboard snapshot. |
 
@@ -102,11 +109,28 @@ Full recall ratio leaderboard: https://medsignalwatch.com/benchmarks/recall-lead
 
 ---
 
-## Quick CLI Lookup (Zero Dependencies, Node >= 18)
+## Quick CLI & MCP Server Usage (Zero Dependencies, Node >= 18)
 
+### 1. CLI Lookup
 ```bash
-# Look up local benchmark metrics + live recent FDA filings for any 3-letter product code:
+# Look up local 500-code benchmark metrics + live recent FDA filings:
+npx openfda-product-code-benchmarks QIH --live
+# or from a local clone:
 node bin/openfda-code-lookup.mjs QIH --live
+```
+
+### 2. Model Context Protocol (MCP) Server (Claude Desktop, Cursor, Antigravity)
+Exposes three zero-auth tools (`lookup_fda_product_code`, `search_fda_product_codes`, and `get_fda_510k_panel_benchmarks`):
+
+```json
+{
+  "mcpServers": {
+    "medsignalwatch": {
+      "command": "npx",
+      "args": ["-y", "-p", "openfda-product-code-benchmarks", "medsignalwatch-mcp"]
+    }
+  }
+}
 ```
 
 ---
@@ -118,9 +142,10 @@ Dedicated to the public domain under **CC0 1.0 Universal (CC0-1.0)**. Derived fr
 ```bibtex
 @dataset{medsignalwatch_openfda_2026,
   author    = {{MedSignalWatch Research}},
-  title     = {{FDA 510(k) Review-Time, Clearance & Recall Benchmarks by 3-Letter Product Code (2024-2026)}},
+  title     = {{FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)}},
   year      = {2026},
   publisher = {MedSignalWatch},
+  doi       = {10.5281/zenodo.24620045},
   url       = {https://medsignalwatch.com/benchmarks/510k-review-times},
   license   = {CC0-1.0}
 }

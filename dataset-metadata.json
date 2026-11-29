@@ -1,7 +1,7 @@
 {
   "title": "FDA 510(k) Clearances, Review Times & Recalls",
-  "subtitle": "180 active FDA 3-letter device product codes: review days, recalls & 21 CFR",
-  "description": "Public-domain (CC0-1.0) benchmark dataset covering 180 active U.S. FDA 3-letter medical device product codes (2024-2026), including 510(k) clearance counts, Class I/II/III device recall ratios, 21 CFR citations, normalized parent OEMs, and specialty review-time medians (134-day global median). Maintained by MedSignalWatch (https://medsignalwatch.com/benchmarks/510k-review-times).",
+  "subtitle": "500 active FDA 3-letter device product codes: review days, recalls & 21 CFR",
+  "description": "Public-domain (CC0-1.0) benchmark dataset covering 500 active U.S. FDA 3-letter medical device product codes (2024-2026), including 510(k) clearance counts, Class I/II/III device recall ratios, 21 CFR citations, normalized parent OEMs, and specialty review-time medians (134-day global median). Maintained by MedSignalWatch (https://medsignalwatch.com/benchmarks/510k-review-times).",
   "id": "medsignalwatch/fda-510k-clearances-review-times-recalls",
   "licenses": [
     {
@@ -18,7 +18,7 @@
   "resources": [
     {
       "path": "data/openfda-product-codes-wave1.csv",
-      "description": "180 active FDA 3-letter medical device product codes with 24-month clearances, recalls, CFR citations, and median review days."
+      "description": "500 active FDA 3-letter medical device product codes with 24-month clearances, recalls, CFR citations, and median review days."
     },
     {
       "path": "data/fda-510k-panel-benchmarks-2026.csv",

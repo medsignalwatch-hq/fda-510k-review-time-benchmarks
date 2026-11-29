@@ -1,17 +1,22 @@
 cff-version: 1.2.0
-title: "FDA 510(k) Review-Time, Clearance & Recall Benchmarks by 3-Letter Product Code (2024-2026)"
+title: "FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)"
 message: "If you reference this benchmark dataset, please cite it using the metadata below."
 type: dataset
 authors:
   - name: "MedSignalWatch Research"
     website: "https://medsignalwatch.com"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24620045
 url: "https://medsignalwatch.com/benchmarks/510k-review-times"
-repository-artifact: "https://medsignalwatch.com/exports/openfda-product-codes-wave1.csv"
+repository-code: "https://github.com/medsignalwatch-hq/fda-510k-review-time-benchmarks"
+repository-artifact: "https://medsignalwatch.com/exports/fda-code-benchmarks.csv"
 license: CC0-1.0
-date-released: "2026-11-28"
+date-released: "2026-11-29"
 keywords:
   - FDA
   - 510k
   - medical-devices
   - regulatory-affairs
   - openfda
+  - medsignalwatch

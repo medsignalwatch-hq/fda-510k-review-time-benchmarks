@@ -1,7 +1,14 @@
 {
   "name": "openfda-510k-product-code-benchmarks",
-  "title": "FDA 510(k) Review-Time, Clearance & Recall Benchmarks by 3-Letter Product Code (2024-2026)",
+  "title": "FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)",
   "homepage": "https://medsignalwatch.com/benchmarks/510k-review-times",
+  "contributors": [
+    {
+      "title": "MedSignalWatch",
+      "role": "author",
+      "path": "https://medsignalwatch.com"
+    }
+  ],
   "licenses": [
     {
       "name": "CC0-1.0",

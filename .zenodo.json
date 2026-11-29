@@ -1,12 +1,12 @@
 {
   "upload_type": "dataset",
-  "title": "FDA 510(k) Review-Time, Clearance & Recall Benchmarks by 3-Letter Product Code (2024-2026)",
+  "title": "FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)",
   "creators": [
     {
       "name": "MedSignalWatch Research"
     }
   ],
-  "description": "<p>Open CC0-1.0 benchmark dataset indexing 180 active U.S. FDA 3-letter medical device product codes (2024–2026), including 24-month 510(k) clearance volumes, Class I/II/III recall counts, recall-to-clearance ratios, governing 21 CFR citations, normalized parent OEMs, and empirical review-time medians across 17 FDA review panels (134-day global median).</p><p>Live interactive benchmarks and daily product-code surveillance index: <a href=\"https://medsignalwatch.com/benchmarks/510k-review-times\">https://medsignalwatch.com/benchmarks/510k-review-times</a></p>",
+  "description": "<p>Open CC0-1.0 benchmark dataset indexing 500 active U.S. FDA 3-letter medical device product codes (2024–2026), including 24-month 510(k) clearance volumes, Class I/II/III recall counts, recall-to-clearance ratios, governing 21 CFR citations, normalized parent OEMs, and empirical review-time medians across 17 FDA review panels (134-day global median).</p><p>Live interactive benchmarks, OpenAPI 3.1 endpoints, and daily product-code surveillance index: <a href=\"https://medsignalwatch.com/benchmarks/510k-review-times\">https://medsignalwatch.com/benchmarks/510k-review-times</a></p>",
   "access_right": "open",
   "license": "cc-zero",
   "keywords": [
@@ -17,7 +17,8 @@
     "openFDA",
     "device recalls",
     "CDRH",
-    "MedTech"
+    "MedTech",
+    "MedSignalWatch"
   ],
   "related_identifiers": [
     {
@@ -31,7 +32,7 @@
       "resource_type": "publication-report"
     },
     {
-      "identifier": "https://medsignalwatch.com/exports/openfda-product-codes-wave1.csv",
+      "identifier": "https://medsignalwatch.com/exports/fda-code-benchmarks.csv",
       "relation": "isIdenticalTo",
       "resource_type": "dataset"
     }

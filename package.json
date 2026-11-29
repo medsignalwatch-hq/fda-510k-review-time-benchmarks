@@ -1,17 +1,23 @@
 {
   "name": "openfda-product-code-benchmarks",
-  "version": "1.0.0",
-  "description": "CC0 FDA 510(k) review-time, clearance, and recall benchmark dataset + CLI lookup by 3-letter FDA product code.",
+  "version": "1.1.0",
+  "description": "CC0 FDA 510(k) review-time, clearance, and recall benchmark dataset across 500 3-letter FDA product codes + CLI & zero-dependency MCP server.",
   "type": "module",
   "license": "CC0-1.0",
   "homepage": "https://medsignalwatch.com/benchmarks/510k-review-times",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/medsignalwatch-hq/fda-510k-review-time-benchmarks.git"
+  },
   "bin": {
-    "openfda-code": "./bin/openfda-code-lookup.mjs"
+    "openfda-code": "./bin/openfda-code-lookup.mjs",
+    "medsignalwatch-mcp": "./bin/medsignalwatch-mcp.mjs"
   },
   "files": [
     "bin/",
     "data/",
     "README.md",
+    "SKILL.md",
     "LICENSE"
   ],
   "engines": {
@@ -24,6 +30,9 @@
     "medtech",
     "medical-devices",
     "regulatory-affairs",
-    "cdrh"
+    "cdrh",
+    "mcp",
+    "model-context-protocol",
+    "medsignalwatch"
   ]
 }
