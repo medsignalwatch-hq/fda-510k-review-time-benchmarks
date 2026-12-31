@@ -31,7 +31,7 @@ console.log(JSON.stringify({
   clearances24m: match.clearances24m,
   recalls24m: match.recalls24m,
   recallRatioPct: match.recallRatioPct,
-  medianReviewDays: match.medianReviewDays,
+  medianReviewDays: Number(match.reviewSampleN || 0) >= 3 ? match.medianReviewDays : null,
   globalMedianDays: match.globalMedianDays,
   topOems: match.topOems || [],
   canonicalUrl: `https://medsignalwatch.com/code/${match.productCode}`

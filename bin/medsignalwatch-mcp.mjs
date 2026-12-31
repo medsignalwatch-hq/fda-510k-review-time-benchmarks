@@ -16,7 +16,7 @@ const hubMap = new Map(hubs.map((h) => [String(h.productCode || '').toUpperCase(
 
 const SERVER_INFO = {
   name: 'medsignalwatch-fda-510k-benchmarks',
-  version: '1.1.0'
+  version: '1.2.0'
 };
 
 const TOOLS = [
@@ -71,7 +71,7 @@ const TOOLS = [
   {
     name: 'get_fda_510k_panel_benchmarks',
     description:
-      'Retrieve U.S. FDA 510(k) review-time benchmarks across all 17 CDRH medical specialty panels (134-day global median), AI/ML software device clearance benchmarks, and highest-volume recall product codes.',
+      'Retrieve U.S. FDA 510(k) review-time benchmarks across 19 CDRH medical specialty panels (128-day global median), AI/ML software device clearance benchmarks, and highest-volume recall product codes.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -133,8 +133,8 @@ async function handleToolCall(name, args = {}) {
         clearances510k: localHub?.clearances24m ?? livePayload?.metrics2024_2026?.clearances510k,
         enforcementRecalls: localHub?.recalls24m ?? livePayload?.metrics2024_2026?.enforcementRecalls,
         recallToClearancePct: localHub?.recallRatioPct ?? livePayload?.metrics2024_2026?.recallToClearancePct,
-        estimatedMedianReviewDays: localHub?.medianReviewDays ?? livePayload?.metrics2024_2026?.estimatedMedianReviewDays,
-        fdaGlobalMedianReviewDays: localHub?.globalMedianDays ?? 134
+        estimatedMedianReviewDays: localHub ? (Number(localHub.reviewSampleN || 0) >= 3 ? localHub.medianReviewDays : null) : livePayload?.metrics2024_2026?.estimatedMedianReviewDays ?? null,
+        fdaGlobalMedianReviewDays: localHub?.globalMedianDays ?? 128
       },
       normalizedTopOems: livePayload?.normalizedTopOems ?? localHub?.topOems ?? [],
       recentFilingsPreview: livePayload?.recentFilings ?? [],
@@ -167,8 +167,8 @@ async function handleToolCall(name, args = {}) {
     matches = matches.slice().sort((a, b) => {
       if (sortBy === 'recalls') return (b.recalls24m || 0) - (a.recalls24m || 0);
       if (sortBy === 'recall_ratio') return (b.recallRatioPct || 0) - (a.recallRatioPct || 0);
-      if (sortBy === 'fastest_review') return (a.medianReviewDays || 9999) - (b.medianReviewDays || 9999);
-      if (sortBy === 'slowest_review') return (b.medianReviewDays || 0) - (a.medianReviewDays || 0);
+      if (sortBy === 'fastest_review') return (Number(a.reviewSampleN || 0) >= 3 ? a.medianReviewDays : 9999) - (Number(b.reviewSampleN || 0) >= 3 ? b.medianReviewDays : 9999);
+      if (sortBy === 'slowest_review') return (Number(b.reviewSampleN || 0) >= 3 ? b.medianReviewDays : 0) - (Number(a.reviewSampleN || 0) >= 3 ? a.medianReviewDays : 0);
       return (b.clearances24m || 0) - (a.clearances24m || 0);
     });
 
@@ -184,7 +184,7 @@ async function handleToolCall(name, args = {}) {
         clearances24m: h.clearances24m,
         recalls24m: h.recalls24m,
         recallRatioPct: h.recallRatioPct,
-        medianReviewDays: h.medianReviewDays,
+        medianReviewDays: Number(h.reviewSampleN || 0) >= 3 ? h.medianReviewDays : null,
         canonicalHubUrl: `https://medsignalwatch.com/code/${h.productCode}`
       })),
       sourceUrl: 'https://medsignalwatch.com/'
