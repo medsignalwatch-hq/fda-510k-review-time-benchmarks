@@ -1,12 +1,12 @@
 {
   "upload_type": "dataset",
-  "title": "FDA 510(k) Review-Time, Clearance & Recall Benchmarks Across 500 3-Letter Product Codes (2024-2026)",
+  "title": "FDA 510(k) Review-Time, Clearance and Recall Benchmarks Across 1,940 Active Product Codes (2024 onward)",
   "creators": [
     {
       "name": "MedSignalWatch Research"
     }
   ],
-  "description": "<p>Open CC0-1.0 benchmark dataset indexing 500 active U.S. FDA 3-letter medical device product codes (2024–2026), including 24-month 510(k) clearance volumes, Class I/II/III recall counts, recall-to-clearance ratios, governing 21 CFR citations, normalized parent OEMs, and empirical review-time medians across 17 FDA review panels (134-day global median).</p><p>Live interactive benchmarks, OpenAPI 3.1 endpoints, and daily product-code surveillance index: <a href=\"https://medsignalwatch.com/benchmarks/510k-review-times\">https://medsignalwatch.com/benchmarks/510k-review-times</a></p>",
+  "description": "<p>Open CC0-1.0 dataset of all 1,940 U.S. FDA medical device product codes with a 510(k) decision or device recall since 2024: clearance and recall counts, 21 CFR citations, normalized manufacturers, and empirical 510(k) elapsed review-time distributions from all 9,485 substantially equivalent openFDA decisions (CDRH median 128 days; Traditional 148 days; Special 29 days).</p><p>Live index and remote MCP server: <a href=\"https://medsignalwatch.com/codes\">https://medsignalwatch.com/codes</a></p>",
   "access_right": "open",
   "license": "cc-zero",
   "keywords": [
@@ -27,14 +27,16 @@
       "resource_type": "publication-report"
     },
     {
-      "identifier": "https://medsignalwatch.com/benchmarks/recall-leaderboard",
-      "relation": "isSupplementTo",
-      "resource_type": "publication-report"
-    },
-    {
       "identifier": "https://medsignalwatch.com/exports/fda-code-benchmarks.csv",
       "relation": "isIdenticalTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/medsignalwatch-hq/fda-510k-review-time-benchmarks",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
     }
-  ]
+  ],
+  "version": "1.2.0",
+  "publication_date": "2026-12-31"
 }

@@ -1,7 +1,7 @@
 {
   "name": "openfda-product-code-benchmarks",
-  "version": "1.1.0",
-  "description": "CC0 FDA 510(k) review-time, clearance, and recall benchmark dataset across 500 3-letter FDA product codes + CLI & zero-dependency MCP server.",
+  "version": "1.2.0",
+  "description": "CC0 FDA 510(k) review-time, clearance and recall benchmarks across 1,940 active FDA product codes, with an offline CLI.",
   "type": "module",
   "license": "CC0-1.0",
   "homepage": "https://medsignalwatch.com/benchmarks/510k-review-times",
