@@ -1,128 +1,179 @@
 {
-  "generatedAt": "2026-11-29T16:44:55.399Z",
-  "globalMedianReviewDays": 134,
-  "sample510kAnalyzed": 300,
-  "sampleRecallsAnalyzed": 100,
-  "totalWave1Hubs": 500,
+  "generatedAt": "2026-12-31T02:58:47.642Z",
+  "globalMedianReviewDays": 128,
+  "sample510kAnalyzed": 9485,
+  "totalActiveCodes": 1940,
   "panelBenchmarks": [
     {
-      "panel": "Ophthalmic",
-      "sampleCount": 3,
-      "medianDays": 271,
-      "minDays": 153,
-      "maxDays": 323
-    },
-    {
-      "panel": "Multi-Specialty / General Devices",
-      "sampleCount": 11,
-      "medianDays": 269,
-      "minDays": 112,
-      "maxDays": 326
-    },
-    {
-      "panel": "Hematology",
-      "sampleCount": 3,
-      "medianDays": 268,
-      "minDays": 222,
-      "maxDays": 270
-    },
-    {
-      "panel": "General Hospital",
-      "sampleCount": 19,
-      "medianDays": 245,
-      "minDays": 28,
-      "maxDays": 360
+      "panel": "Pathology",
+      "sampleCount": 37,
+      "medianDays": 239,
+      "p25Days": 106,
+      "p75Days": 267,
+      "minDays": 106,
+      "maxDays": 267
     },
     {
       "panel": "Anesthesiology",
-      "sampleCount": 7,
-      "medianDays": 242,
-      "minDays": 29,
-      "maxDays": 402
-    },
-    {
-      "panel": "Immunology",
-      "sampleCount": 3,
-      "medianDays": 227,
-      "minDays": 65,
-      "maxDays": 269
-    },
-    {
-      "panel": "Radiology",
-      "sampleCount": 32,
-      "medianDays": 156,
-      "minDays": 21,
-      "maxDays": 273
-    },
-    {
-      "panel": "Cardiovascular",
-      "sampleCount": 40,
-      "medianDays": 154,
-      "minDays": 28,
-      "maxDays": 566
-    },
-    {
-      "panel": "Neurology",
-      "sampleCount": 26,
-      "medianDays": 147,
-      "minDays": 30,
-      "maxDays": 312
+      "sampleCount": 282,
+      "medianDays": 224,
+      "p25Days": 131,
+      "p75Days": 267,
+      "minDays": 131,
+      "maxDays": 267
     },
     {
       "panel": "Clinical Chemistry",
-      "sampleCount": 12,
-      "medianDays": 142,
-      "minDays": 26,
-      "maxDays": 445
+      "sampleCount": 198,
+      "medianDays": 177,
+      "p25Days": 81,
+      "p75Days": 259,
+      "minDays": 81,
+      "maxDays": 259
     },
     {
-      "panel": "Obstetrics/Gynecology",
-      "sampleCount": 9,
-      "medianDays": 140,
-      "minDays": 97,
-      "maxDays": 275
-    },
-    {
-      "panel": "Gastroenterology, Urology",
-      "sampleCount": 13,
-      "medianDays": 105,
-      "minDays": 29,
-      "maxDays": 265
-    },
-    {
-      "panel": "Physical Medicine",
-      "sampleCount": 9,
-      "medianDays": 105,
-      "minDays": 37,
-      "maxDays": 201
-    },
-    {
-      "panel": "General, Plastic Surgery",
-      "sampleCount": 40,
-      "medianDays": 96,
-      "minDays": 29,
-      "maxDays": 394
-    },
-    {
-      "panel": "Microbiology",
-      "sampleCount": 17,
-      "medianDays": 90,
-      "minDays": 18,
+      "panel": "Hematology",
+      "sampleCount": 54,
+      "medianDays": 167,
+      "p25Days": 67,
+      "p75Days": 266,
+      "minDays": 67,
       "maxDays": 266
     },
     {
+      "panel": "Immunology",
+      "sampleCount": 65,
+      "medianDays": 167,
+      "p25Days": 90,
+      "p75Days": 265,
+      "minDays": 90,
+      "maxDays": 265
+    },
+    {
+      "panel": "Obstetrics/Gynecology",
+      "sampleCount": 280,
+      "medianDays": 163,
+      "p25Days": 100,
+      "p75Days": 251,
+      "minDays": 100,
+      "maxDays": 251
+    },
+    {
+      "panel": "Ear, Nose, Throat",
+      "sampleCount": 128,
+      "medianDays": 157,
+      "p25Days": 93,
+      "p75Days": 249,
+      "minDays": 93,
+      "maxDays": 249
+    },
+    {
+      "panel": "Ophthalmic",
+      "sampleCount": 126,
+      "medianDays": 154,
+      "p25Days": 89,
+      "p75Days": 253,
+      "minDays": 89,
+      "maxDays": 253
+    },
+    {
+      "panel": "Cardiovascular",
+      "sampleCount": 1092,
+      "medianDays": 141,
+      "p25Days": 73,
+      "p75Days": 229,
+      "minDays": 73,
+      "maxDays": 229
+    },
+    {
+      "panel": "Gastroenterology, Urology",
+      "sampleCount": 709,
+      "medianDays": 140,
+      "p25Days": 86,
+      "p75Days": 223,
+      "minDays": 86,
+      "maxDays": 223
+    },
+    {
+      "panel": "General Hospital",
+      "sampleCount": 526,
+      "medianDays": 140,
+      "p25Days": 82,
+      "p75Days": 245,
+      "minDays": 82,
+      "maxDays": 245
+    },
+    {
+      "panel": "Microbiology",
+      "sampleCount": 305,
+      "medianDays": 139,
+      "p25Days": 87,
+      "p75Days": 249,
+      "minDays": 87,
+      "maxDays": 249
+    },
+    {
+      "panel": "Radiology",
+      "sampleCount": 1348,
+      "medianDays": 137,
+      "p25Days": 91,
+      "p75Days": 210,
+      "minDays": 91,
+      "maxDays": 210
+    },
+    {
+      "panel": "Neurology",
+      "sampleCount": 614,
+      "medianDays": 128,
+      "p25Days": 89,
+      "p75Days": 211,
+      "minDays": 89,
+      "maxDays": 211
+    },
+    {
       "panel": "Dental",
-      "sampleCount": 21,
-      "medianDays": 90,
-      "minDays": 1,
-      "maxDays": 296
+      "sampleCount": 701,
+      "medianDays": 127,
+      "p25Days": 85,
+      "p75Days": 234,
+      "minDays": 85,
+      "maxDays": 234
+    },
+    {
+      "panel": "Physical Medicine",
+      "sampleCount": 343,
+      "medianDays": 119,
+      "p25Days": 87,
+      "p75Days": 209,
+      "minDays": 87,
+      "maxDays": 209
+    },
+    {
+      "panel": "General, Plastic Surgery",
+      "sampleCount": 1104,
+      "medianDays": 102,
+      "p25Days": 62,
+      "p75Days": 188,
+      "minDays": 62,
+      "maxDays": 188
     },
     {
       "panel": "Orthopedic",
-      "sampleCount": 35,
-      "medianDays": 79,
-      "minDays": 27,
-      "maxDays": 423
+      "sampleCount": 1278,
+      "medianDays": 89,
+      "p25Days": 52,
+      "p75Days": 170,
+      "minDays": 52,
+      "maxDays": 170
+    },
+    {
+      "panel": "Clinical Toxicology",
+      "sampleCount": 61,
+      "medianDays": 56,
+      "p25Days": 34,
+      "p75Days": 135,
+      "minDays": 34,
+      "maxDays": 135
     }
   ],
   "recallLeaderboard": [
@@ -147,16 +198,16 @@
       "deviceName": "General Surgery Tray",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 233,
-      "clearances24m": 4,
-      "recallRatioPct": 5825
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "KDD",
       "deviceName": "Kit, Surgical Instrument, Disposable",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 199,
-      "clearances24m": 4,
-      "recallRatioPct": 4975
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "FPA",
@@ -179,16 +230,16 @@
       "deviceName": "Cardiovascular Procedure Kit",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 114,
-      "clearances24m": 4,
-      "recallRatioPct": 2850
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "OJH",
       "deviceName": "Orthopedic Tray",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 112,
-      "clearances24m": 4,
-      "recallRatioPct": 2800
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "JWH",
@@ -251,8 +302,8 @@
       "deviceName": "Cabinet, Table And Tray, Anesthesia",
       "medicalSpecialty": "Anesthesiology",
       "recalls24m": 77,
-      "clearances24m": 4,
-      "recallRatioPct": 1925
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "LLZ",
@@ -267,8 +318,8 @@
       "deviceName": "Tourniquet, Pneumatic",
       "medicalSpecialty": "General, Plastic Surgery",
       "recalls24m": 72,
-      "clearances24m": 4,
-      "recallRatioPct": 1800
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "IZL",
@@ -283,16 +334,16 @@
       "deviceName": "Analyzer, Chemistry (Photometric, Discrete), For Clinical Use",
       "medicalSpecialty": "Clinical Chemistry",
       "recalls24m": 70,
-      "clearances24m": 4,
-      "recallRatioPct": 1750
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "OES",
       "deviceName": "Cardiac Catheterization Kit",
       "medicalSpecialty": "Cardiovascular",
       "recalls24m": 64,
-      "clearances24m": 4,
-      "recallRatioPct": 1600
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "KNS",
@@ -339,24 +390,24 @@
       "deviceName": "Gas-Machine, Anesthesia",
       "medicalSpecialty": "Anesthesiology",
       "recalls24m": 55,
-      "clearances24m": 4,
-      "recallRatioPct": 1375
+      "clearances24m": 3,
+      "recallRatioPct": 1833.3
     },
     {
       "productCode": "CHL",
       "deviceName": "Electrode Measurement, Blood-Gases (Pco2, Po2) And Blood Ph",
       "medicalSpecialty": "Clinical Chemistry",
       "recalls24m": 52,
-      "clearances24m": 4,
-      "recallRatioPct": 1300
+      "clearances24m": 3,
+      "recallRatioPct": 1733.3
     },
     {
       "productCode": "FDE",
       "deviceName": "Laparoscopy Kit",
       "medicalSpecialty": "Gastroenterology, Urology",
       "recalls24m": 51,
-      "clearances24m": 4,
-      "recallRatioPct": 1275
+      "clearances24m": 0,
+      "recallRatioPct": null
     },
     {
       "productCode": "KNT",
@@ -578,5 +629,36 @@
       "clearances24m": 6,
       "medianReviewDays": 156
     }
-  ]
+  ],
+  "window": {
+    "start": "2024-01-01",
+    "end": "2026-12-31"
+  },
+  "cdrh": {
+    "n": 9485,
+    "median": 128,
+    "p25": 77,
+    "p75": 224
+  },
+  "byClearanceType": {
+    "Traditional": {
+      "n": 7911,
+      "p25Days": 90,
+      "medianDays": 148,
+      "p75Days": 239
+    },
+    "Special": {
+      "n": 1466,
+      "p25Days": 28,
+      "medianDays": 29,
+      "p75Days": 59
+    },
+    "Abbreviated": {
+      "n": 108,
+      "p25Days": 88,
+      "medianDays": 140,
+      "p75Days": 256
+    }
+  },
+  "methodology": "Every substantially-equivalent openFDA 510(k) decision from 2024-01-01 to 2026-12-31 (n=9485). Elapsed calendar days from FDA date received to decision date, including sponsor Additional Information hold time. Panels by FDA advisory committee; panels with fewer than 20 decisions omitted. minDays/maxDays carry the panel P25/P75."
 }
